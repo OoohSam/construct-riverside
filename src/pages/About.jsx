@@ -98,11 +98,11 @@ const About = () => {
     <>
       {/* SEO: provide route-specific metadata for the developer and project overview page. */}
       <Seo
-        title="About Riverside Azure | JNC Brothers & Company"
-        description="Learn about JNC Brothers & Company Limited, the developer behind Riverside Azure in Nairobi, and explore its experience across residential and hospitality developments in Kenya."
+        title="About Riverside Azure | Riverside Apartments in Nairobi"
+        description="Learn about Riverside Azure, the residential apartment development in Riverside Nairobi by JNC Brothers & Company Limited, and its approach to contemporary living."
         canonicalPath="/about"
-        ogTitle="About Riverside Azure | JNC Brothers & Company"
-        ogDescription="Meet the developer behind Riverside Azure and learn about JNC Brothers & Company Limited’s approach to residential and hospitality developments in Kenya."
+        ogTitle="About Riverside Azure | Riverside Apartments in Nairobi"
+        ogDescription="Discover the developer behind Riverside Azure and the residential vision for premium apartments in Riverside, Nairobi."
       />
 
       <main className="about-page">

@@ -265,7 +265,7 @@ const UnitSection = ({ onInquire, onOpenModal }) => {
                   >
                     <img 
                       src={image} 
-                      alt={`Thumbnail ${index + 1}`} 
+                      alt={`${activeUnit.name} thumbnail view ${index + 1}`}
                       onError={(e) => {
                         e.currentTarget.onerror = null;
                         e.currentTarget.src = fallbackImage;

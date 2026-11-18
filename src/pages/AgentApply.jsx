@@ -1,8 +1,7 @@
 import AgentPicture from "../assets/hero/riverside-azure-real-estate-agents-nairobi-kenya.webp";
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-
-
+import Seo from "../components/Seo";
 
 const AgentApply = () => {
   const [form, setForm] = useState({
@@ -69,6 +68,12 @@ const AgentApply = () => {
 
   return (
     <>
+      <Seo
+        title="Agent Application | Riverside Azure"
+        description="Apply to become a Riverside Azure sales partner or property agent in Nairobi."
+        canonicalPath="/agent-apply"
+        noIndex
+      />
       <main className="agent-page">
         
         {/* =====================================================
