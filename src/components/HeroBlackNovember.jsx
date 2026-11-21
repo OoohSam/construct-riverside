@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import heroImage from "../assets/hero/sunlit-luxury-balcony-overlooking-nairobi.webp";
 import { trackMetaEvent, createEventId } from "../lib/metaPixel.js";
+import { createPortal } from "react-dom";
 
 // These are cropped concept images, not verified photos of the actual units.
 const rooms = [
@@ -47,6 +48,103 @@ function FloatingGold() {
   );
 }
 
+
+function RiversideAzureLoader() {
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      return;
+    }
+
+    try {
+      if (window.sessionStorage.getItem("riverside-azure-loader-seen")) {
+        return;
+      }
+    } catch {
+      // The loader can still play if session storage is unavailable.
+    }
+
+    setVisible(true);
+  }, []);
+
+  function finish(event) {
+    if (event.animationName !== "ra-loader-dismiss") return;
+
+    setVisible(false);
+
+    try {
+      window.sessionStorage.setItem("riverside-azure-loader-seen", "1");
+    } catch {
+      // The loader has already been dismissed.
+    }
+  }
+
+  if (!visible) return null;
+
+  const logo = "/models/Riverside-azure-Gold-Logo.png";
+
+  return createPortal(
+    <div className="ra-loader" aria-hidden="true" onAnimationEnd={finish}>
+      <div className="ra-loader-mark">
+        <img className="ra-loader-ghost" src={logo} alt="" />
+        <img className="ra-loader-fill" src={logo} alt="" />
+      </div>
+
+      <style>{`
+        .ra-loader {
+          position: fixed;
+          inset: 0;
+          z-index: 10000;
+          display: grid;
+          place-items: center;
+          background: #000;
+          pointer-events: none;
+          animation: ra-loader-dismiss 250ms ease-in 1050ms both;
+        }
+
+        .ra-loader-mark {
+          position: relative;
+          width: min(80vw, 410px);
+          display: grid;
+        }
+
+        .ra-loader-mark img {
+          grid-area: 1 / 1;
+          display: block;
+          width: 100%;
+          height: auto;
+        }
+
+        .ra-loader-ghost {
+          opacity: 0.14;
+        }
+
+        .ra-loader-fill {
+          animation: ra-logo-reveal 800ms ease-out 100ms both;
+        }
+
+        @keyframes ra-logo-reveal {
+          from { clip-path: inset(0 100% 0 0); }
+          to { clip-path: inset(0); }
+        }
+
+        @keyframes ra-loader-dismiss {
+          to {
+            opacity: 0;
+            visibility: hidden;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .ra-loader { display: none; }
+        }
+      `}</style>
+    </div>,
+    document.body
+  );
+}
+
 export default function HeroBlackNovember({ onCtaClick }) {
   const [imageLoaded, setImageLoaded] = useState(false);
   const [scrollY, setScrollY] = useState(0);
@@ -81,6 +179,8 @@ export default function HeroBlackNovember({ onCtaClick }) {
 
   return (
     <>
+
+      <RiversideAzureLoader />
       <section className="bn-hero" aria-label="Riverside Azure Black November offer">
         <div className="bn-background" aria-hidden="true">
           <img

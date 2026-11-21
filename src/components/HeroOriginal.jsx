@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import heroImage from "../assets/hero/sunlit-luxury-balcony-overlooking-nairobi.webp";
 
 
@@ -10,6 +11,31 @@ import {
 export default function Hero({ onCtaClick }) {
   const [scrollY, setScrollY] = useState(0);
   const [imageLoaded, setImageLoaded] = useState(false);
+
+  const [showLoader, setShowLoader] = useState(false);
+
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    try {
+      if (window.sessionStorage.getItem("riverside-azure-loader-seen")) return;
+    } catch {
+      // The intro can still play when browser storage is unavailable.
+    }
+
+    setShowLoader(true);
+  }, []);
+
+  const finishLoader = (event) => {
+    if (event.target !== event.currentTarget) return;
+
+    setShowLoader(false);
+    try {
+      window.sessionStorage.setItem("riverside-azure-loader-seen", "1");
+    } catch {
+      // Closing the intro does not depend on browser storage.
+    }
+  };
 
   useEffect(() => {
     let ticking = false;
@@ -60,6 +86,15 @@ export default function Hero({ onCtaClick }) {
 
   return (
     <>
+      {showLoader && createPortal(
+        <div className="ra-loader" aria-hidden="true" onAnimationEnd={finishLoader}>
+          <div className="ra-loader-mark">
+            <img className="ra-loader-ghost" src="/models/Riverside-azure-Gold-Logo.png" alt="" />
+            <img className="ra-loader-fill" src="/models/Riverside-azure-Gold-Logo.png" alt="" />
+          </div>
+        </div>,
+        document.body
+      )}
       <section
         className="hero-section"
         aria-label="Riverside Azure Luxury Apartments"
@@ -138,6 +173,15 @@ export default function Hero({ onCtaClick }) {
       </section>
 
       <style>{`
+        .ra-loader { position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center; background: #000; pointer-events: none; animation: ra-loader-dismiss 250ms ease-in 1050ms both }
+        .ra-loader-mark { position: relative; width: min(80vw, 410px); display: grid }
+        .ra-loader-mark img { grid-area: 1 / 1; display: block; width: 100%; height: auto }
+        .ra-loader-ghost { opacity: .14 }
+        .ra-loader-fill { animation: ra-logo-reveal 800ms ease-out 100ms both }
+        @keyframes ra-logo-reveal { from { clip-path: inset(0 100% 0 0) } to { clip-path: inset(0) } }
+        @keyframes ra-loader-dismiss { to { opacity: 0; visibility: hidden } }
+        @media (prefers-reduced-motion: reduce) { .ra-loader { display: none } }
+
         /* ==========================================
            HERO FOUNDATION
         ========================================== */
@@ -630,272 +674,3 @@ export default function Hero({ onCtaClick }) {
     </>
   );
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
