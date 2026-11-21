@@ -173,11 +173,11 @@ export default function Hero({ onCtaClick }) {
       </section>
 
       <style>{`
-        .ra-loader { position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center; background: #000; pointer-events: none; animation: ra-loader-dismiss 250ms ease-in 1050ms both }
+        .ra-loader { position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center; background: #000; pointer-events: none; animation: ra-loader-dismiss 250ms ease-in 1750ms both }
         .ra-loader-mark { position: relative; width: min(80vw, 410px); display: grid }
         .ra-loader-mark img { grid-area: 1 / 1; display: block; width: 100%; height: auto }
         .ra-loader-ghost { opacity: .14 }
-        .ra-loader-fill { animation: ra-logo-reveal 800ms ease-out 100ms both }
+        .ra-loader-fill { animation: ra-logo-reveal 1500ms ease-out 100ms both }
         @keyframes ra-logo-reveal { from { clip-path: inset(0 100% 0 0) } to { clip-path: inset(0) } }
         @keyframes ra-loader-dismiss { to { opacity: 0; visibility: hidden } }
         @media (prefers-reduced-motion: reduce) { .ra-loader { display: none } }
