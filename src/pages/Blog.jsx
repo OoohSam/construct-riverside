@@ -97,7 +97,7 @@ const Blog = () => {
               >
                 <Link to={`/blog/${featuredPost.slug}`} className="featured-editorial-card">
                   <div className="featured-visual">
-                    <img src={featuredPost.image} alt={featuredPost.title} loading="lazy" />
+                    <img src={featuredPost.image} alt="Riverside Azure feature image for Nairobi property and investment articles" loading="lazy" />
                   </div>
                   
                   <div className="featured-content">
@@ -155,7 +155,7 @@ const Blog = () => {
                   >
                     <Link to={`/blog/${post.slug}`} className="article-card">
                       <div className="card-visual">
-                        <img src={post.image} alt={post.title} loading="lazy" />
+                        <img src={post.image} alt="Riverside Azure image accompanying a Nairobi property and investment article" loading="lazy" />
                       </div>
                       <div className="card-content">
                         <div className="article-meta">

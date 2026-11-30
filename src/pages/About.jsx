@@ -98,11 +98,11 @@ const About = () => {
     <>
       {/* SEO: provide route-specific metadata for the developer and project overview page. */}
       <Seo
-        title="About Riverside Azure | Real Estate Company in Nairobi"
-        description="Learn about Riverside Azure, a growing real estate company in Nairobi developing premium residential projects in Riverside. Discover our identity, developer story and apartment offerings."
+        title="About Riverside Azure | Riverside Apartments in Nairobi"
+        description="Learn about Riverside Azure, the residential apartment development in Riverside Nairobi by JNC Brothers & Company Limited, and its approach to contemporary living."
         canonicalPath="/about"
-        ogTitle="About Riverside Azure | Real Estate Company in Nairobi"
-        ogDescription="Discover Riverside Azure, a residential real estate company in Nairobi creating premium apartments and lifestyle-focused developments in Riverside."
+        ogTitle="About Riverside Azure | Riverside Apartments in Nairobi"
+        ogDescription="Discover the developer behind Riverside Azure and the residential vision for premium apartments in Riverside, Nairobi."
       />
 
       <main className="about-page">
@@ -118,6 +118,7 @@ const About = () => {
                 muted
                 loop
                 playsInline
+                aria-hidden="true"
                 preload="metadata"
                 poster={fallbackImage}
                 onError={() => setVideoError(true)}
@@ -128,7 +129,8 @@ const About = () => {
             ) : (
               <img
                 src={fallbackImage}
-                alt="Riverside Azure exterior"
+                alt=""
+                aria-hidden="true"
                 className="hero-media"
               />
             )}
@@ -147,8 +149,8 @@ const About = () => {
                   These spans force the text to stay on one line each 
                   without breaking awkwardly, perfectly centered.
                 */}
-                <span className="title-line">Built on experience.</span>
-                <span className="title-line text-gold">Designed for tomorrow.</span>
+                <span className="title-line">Riverside Azure.</span>
+                <span className="title-line text-gold">Built on experience.</span>
               </motion.h1>
               
               <motion.p
@@ -192,8 +194,9 @@ const About = () => {
                 className="col-right"
               >
                 <p className="body-large text-white">
-                  A Chinese-backed developer with established experience across
-                  hospitality and residential projects in Kenya.
+                  JNC Brothers &amp; Company Limited is the developer behind Riverside
+                  Azure, with experience across hospitality and residential
+                  projects in Kenya.
                 </p>
                 <p className="body-standard text-white-muted">
                   The company brings together international development
@@ -269,8 +272,9 @@ const About = () => {
                   <div className="project-visual">
                     <img
                       src={project.image}
-                      alt={project.name}
+                      alt={`${project.name} completed ${project.type.toLowerCase()} development`}
                       loading="lazy"
+                      decoding="async"
                     />
                     {project.isVideo && (
                       <div className="play-indicator">Watch Video</div>

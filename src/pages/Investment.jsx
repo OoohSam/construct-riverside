@@ -1,493 +1,606 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import Seo from "../components/Seo";
 import heroImg from "../assets/hero/Front-View.webp";
 
 const roiData = [
-  {
-    id: 1,
-    unit: "1 Bedroom",
-    shortUnit: "01",
-    price: 7800000,
-    furnishedRent: 160000,
-    unfurnishedRent: 80000,
-    furnishedRoi: 24,
-    unfurnishedRoi: 12,
-    furnishedPayback: "4 years",
-    unfurnishedPayback: "8 years",
-  },
-  {
-    id: 2,
-    unit: "2 Bedrooms",
-    shortUnit: "02",
-    price: 12000000,
-    furnishedRent: 220000,
-    unfurnishedRent: 150000,
-    furnishedRoi: 18,
-    unfurnishedRoi: 12,
-    furnishedPayback: "6 years",
-    unfurnishedPayback: "8 years",
-  },
-  {
-    id: 3,
-    unit: "3 Bedrooms",
-    shortUnit: "03",
-    price: 22000000,
-    furnishedRent: 300000,
-    unfurnishedRent: 200000,
-    furnishedRoi: 16,
-    unfurnishedRoi: 14,
-    furnishedPayback: "6 years",
-    unfurnishedPayback: "7 years",
-  },
+	{
+		id: 1,
+		unit: "1 Bedroom",
+		shortUnit: "01",
+		price: 7800000,
+		furnishedRent: 160000,
+		unfurnishedRent: 80000,
+		furnishedRoi: 24,
+		unfurnishedRoi: 12,
+		furnishedPayback: "4 years",
+		unfurnishedPayback: "8 years",
+	},
+	{
+		id: 2,
+		unit: "2 Bedrooms",
+		shortUnit: "02",
+		price: 12000000,
+		furnishedRent: 220000,
+		unfurnishedRent: 150000,
+		furnishedRoi: 18,
+		unfurnishedRoi: 12,
+		furnishedPayback: "6 years",
+		unfurnishedPayback: "8 years",
+	},
+	{
+		id: 3,
+		unit: "3 Bedrooms",
+		shortUnit: "03",
+		price: 22000000,
+		furnishedRent: 300000,
+		unfurnishedRent: 200000,
+		furnishedRoi: 16,
+		unfurnishedRoi: 14,
+		furnishedPayback: "6 years",
+		unfurnishedPayback: "7 years",
+	},
 ];
 
 const formatKes = (value) => `KSh ${Number(value).toLocaleString("en-KE")}`;
 
 const InvestmentPage = ({ onCtaClick }) => {
-  const [selectedUnitId, setSelectedUnitId] = useState(1);
-  const [rentalType, setRentalType] = useState("furnished");
-  const [scroll, setScroll] = useState(0);
+	const [selectedUnitId, setSelectedUnitId] = useState(1);
+	const [rentalType, setRentalType] = useState("furnished");
+	const [scroll, setScroll] = useState(0);
 
-  const selectedUnit = useMemo(
-    () => roiData.find((item) => item.id === selectedUnitId) || roiData[0],
-    [selectedUnitId]
-  );
+	const selectedUnit = useMemo(
+		() => roiData.find((item) => item.id === selectedUnitId) || roiData[0],
+		[selectedUnitId]
+	);
 
-  const monthlyRent = rentalType === "furnished" ? selectedUnit.furnishedRent : selectedUnit.unfurnishedRent;
-  const annualIncome = monthlyRent * 12;
-  const grossRoi = selectedUnit.price > 0 ? ((annualIncome / selectedUnit.price) * 100).toFixed(1) : "0.0";
-  const paybackPeriod = rentalType === "furnished" ? selectedUnit.furnishedPayback : selectedUnit.unfurnishedPayback;
+	const monthlyRent =
+		rentalType === "furnished"
+			? selectedUnit.furnishedRent
+			: selectedUnit.unfurnishedRent;
+	const annualIncome = monthlyRent * 12;
+	const grossRoi =
+		selectedUnit.price > 0
+			? ((annualIncome / selectedUnit.price) * 100).toFixed(1)
+			: "0.0";
+	const paybackPeriod =
+		rentalType === "furnished"
+			? selectedUnit.furnishedPayback
+			: selectedUnit.unfurnishedPayback;
 
-  useEffect(() => {
-    const onScroll = () => {
-      const total = document.body.scrollHeight - window.innerHeight;
-      const progress = total > 0 ? window.scrollY / total : 0;
-      setScroll(progress);
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+	useEffect(() => {
+		const onScroll = () => {
+			const total = document.body.scrollHeight - window.innerHeight;
+			const progress = total > 0 ? window.scrollY / total : 0;
+			setScroll(progress);
+		};
+		window.addEventListener("scroll", onScroll, { passive: true });
+		return () => window.removeEventListener("scroll", onScroll);
+	}, []);
 
-  const highlights = [
-    {
-      number: "01",
-      title: "Riverside Address",
-      text: "A strategically positioned residential address within one of Nairobi's established business and lifestyle corridors.",
-    },
-    {
-      number: "02",
-      title: "Rental Demand",
-      text: "The location is positioned to serve professionals, expatriates, corporate tenants, long-term residents and short-stay demand.",
-    },
-    {
-      number: "03",
-      title: "Multiple Strategies",
-      text: "Investors can evaluate furnished and unfurnished rental approaches across three distinct residential typologies.",
-    },
-  ];
+	const highlights = [
+		{
+			number: "01",
+			title: "Riverside Address",
+			text: "A strategically positioned residential address within one of Nairobi's established business and lifestyle corridors.",
+		},
+		{
+			number: "02",
+			title: "Rental Demand",
+			text: "The location is positioned to serve professionals, expatriates, corporate tenants, long-term residents and short-stay demand.",
+		},
+		{
+			number: "03",
+			title: "Multiple Strategies",
+			text: "Investors can evaluate furnished and unfurnished rental approaches across three distinct residential typologies.",
+		},
+	];
 
-  /* =========================================================
-     GALLERY MOTION (Quiet & Restrained)
-     ========================================================= */
-  const quietEase = [0.25, 1, 0.5, 1];
+	/* =========================================================
+	   GALLERY MOTION (Quiet & Restrained)
+	   ========================================================= */
+	const quietEase = [0.25, 1, 0.5, 1];
 
-  const fadeUp = {
-    hidden: { opacity: 0, y: 15 },
-    visible: { opacity: 1, y: 0, transition: { duration: 1, ease: quietEase } }
-  };
+	const fadeUp = {
+		hidden: { opacity: 0, y: 15 },
+		visible: {
+			opacity: 1,
+			y: 0,
+			transition: { duration: 1, ease: quietEase },
+		},
+	};
 
-  const fadeStagger = {
-    hidden: { opacity: 0, y: 10 },
-    visible: (customDelay) => ({
-      opacity: 1,
-      y: 0,
-      transition: { duration: 0.8, delay: customDelay, ease: quietEase }
-    })
-  };
+	const fadeStagger = {
+		hidden: { opacity: 0, y: 10 },
+		visible: (customDelay) => ({
+			opacity: 1,
+			y: 0,
+			transition: { duration: 0.8, delay: customDelay, ease: quietEase },
+		}),
+	};
 
-  return (
-    <>
-      {/* SEO: set investment-page metadata to match property-investor intent without overstating ROI. */}
-      <Seo
-        title="Off-Plan Apartments for Sale in Riverside Nairobi | Riverside Azure"
-        description="Discover premium 1, 2 & 3 bedroom off-plan apartments for sale on Riverside Drive, Nairobi. Secure luxury property investments with Riverside Azure today."
-        canonicalPath="/investment"
-        ogTitle="Off-Plan Apartments for Sale in Riverside Nairobi | Riverside Azure"
-        ogDescription="Explore the finest off-plan properties in Nairobi's prestigious Riverside neighborhood. High-yield residential real estate units at 25 Riverside Drive."
-      />
+	return (
+		<>
+			{/* SEO: set investment-page metadata to match property-investor intent without overstating ROI. */}
+			<Seo
+				title="Property Investment in Nairobi | Riverside Azure"
+				description="Learn about residential property investment in Nairobi and the Riverside Azure development, including location, apartment options and investment considerations in Riverside."
+				canonicalPath="/investment"
+				ogTitle="Property Investment in Nairobi | Riverside Azure"
+				ogDescription="Explore residential property investment opportunities in Nairobi with Riverside Azure’s premium apartments in Riverside, Nairobi."
+			/>
 
-      <main className="investment-page">
-        {/* Progress Bar */}
-        <div className="scroll-progress" style={{ transform: `scaleX(${scroll})` }} />
+			<main className="investment-page">
+				{/* Progress Bar */}
+				<div
+					className="scroll-progress"
+					style={{ transform: `scaleX(${scroll})` }}
+				/>
 
-        {/* =========================================================
-            HERO
-            ========================================================= */}
-        <section className="inv-hero">
-          <div className="inv-hero-bg">
-            <motion.img
-              src={heroImg}
-              alt="Riverside Azure Luxury Off-Plan Apartments for Sale in Nairobi Riverside"
-              initial={{ scale: 1.05 }}
-              animate={{ scale: 1 }}
-              transition={{ duration: 2, ease: quietEase }}
-            />
-            <div className="inv-hero-overlay" />
-          </div>
+				{/* =========================================================
+					HERO
+					========================================================= */}
+				<section className="inv-hero">
+					<div className="inv-hero-bg">
+						<motion.img
+							src={heroImg}
+							alt="Riverside Azure Luxury Off-Plan Apartments for Sale in Nairobi Riverside"
+							initial={{ scale: 1.05 }}
+							animate={{ scale: 1 }}
+							transition={{ duration: 2, ease: quietEase }}
+						/>
+						<div className="inv-hero-overlay" />
+					</div>
 
-          <div className="container inv-hero-content">
-            <motion.div
-              initial="hidden"
-              animate="visible"
-              variants={{ visible: { transition: { staggerChildren: 0.15 } } }}
-            >
-              <motion.span className="section-meta gold-text" variants={fadeUp}>
-                Off-Plan Properties · Riverside, Nairobi
-              </motion.span>
-              <motion.h1 className="hero-title" variants={fadeUp}>
-                Invest in a<br />
-                considered address.
-              </motion.h1>
-              <motion.p className="hero-desc" variants={fadeUp}>
-                Riverside Azure combines a prime Nairobi address with modern 
-                off plan properties, flexible residential typologies, and projected rental income potential.
-              </motion.p>
-              <motion.button type="button" onClick={onCtaClick} className="btn-solid-hero" variants={fadeUp}>
-                Speak to an Advisor
-              </motion.button>
-            </motion.div>
-          </div>
-        </section>
+					<div className="container inv-hero-content">
+						<motion.div
+							initial="hidden"
+							animate="visible"
+							variants={{ visible: { transition: { staggerChildren: 0.15 } } }}
+						>
+							<motion.span
+								className="section-meta gold-text"
+								variants={fadeUp}
+							>
+								Off-Plan Properties · Riverside, Nairobi
+							</motion.span>
+							<motion.h1 className="hero-title" variants={fadeUp}>
+								Property investment
+								<br />
+								in Riverside, Nairobi.
+							</motion.h1>
+							<motion.p className="hero-desc" variants={fadeUp}>
+								Riverside Azure combines a prime Nairobi address with modern
+								off plan properties, flexible residential typologies, and projected
+								rental income potential.
+							</motion.p>
+							<motion.button
+								type="button"
+								onClick={onCtaClick}
+								className="btn-solid-hero"
+								variants={fadeUp}
+							>
+								Speak to an Advisor
+							</motion.button>
+						</motion.div>
+					</div>
+				</section>
 
-        {/* =========================================================
-            INTRO
-            ========================================================= */}
-        <section className="inv-intro">
-          <div className="container">
-            <div className="inv-grid-50">
-              <motion.div
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, amount: 0.2 }}
-                variants={fadeUp}
-              >
-                <span className="section-meta">Nairobi Real Estate Investment</span>
-                <h2 className="section-title">
-                  Luxury Off-Plan<br />Assets with Purpose.
-                </h2>
-              </motion.div>
+				{/* =========================================================
+					INTRO
+					========================================================= */}
+				<section className="inv-intro">
+					<div className="container">
+						<div className="inv-grid-50">
+							<motion.div
+								initial="hidden"
+								whileInView="visible"
+								viewport={{ once: true, amount: 0.2 }}
+								variants={fadeUp}
+							>
+								<span className="section-meta">
+									Nairobi Real Estate Investment
+								</span>
+								<h2 className="section-title">
+									Luxury Off-Plan
+									<br />
+									Assets with Purpose.
+								</h2>
+							</motion.div>
 
-              <motion.div
-                className="inv-copy"
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, amount: 0.2 }}
-                custom={0.15}
-                variants={fadeStagger}
-              >
-                <p className="lead-text">
-                  The value of premium off-plan apartments in Riverside Nairobi is shaped by more than its purchase price.
-                </p>
-                <p className="body-text">
-                  Location, tenant demand, usability, rental strategy, and the 
-                  quality of the underlying architecture all influence an asset's long-term ROI potential.
-                </p>
-                <p className="body-text">
-                  Riverside Azure is positioned perfectly at 25 Riverside Drive, giving 
-                  investors premier access to premium off plan properties in a historic upscale neighborhood 
-                  while offering a contemporary residential product designed for modern urban living.
-                </p>
-                <div className="inv-signature">
-                  <span className="gold-rule" />
-                  <span>25 Riverside Drive · Nairobi</span>
-                </div>
-              </motion.div>
-            </div>
-          </div>
-        </section>
-
-        {/* =========================================================
-            THESIS (Highlights)
-            ========================================================= */}
-        <section className="inv-thesis">
-          <div className="container">
-            <motion.div
-              className="inv-header-row"
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, amount: 0.2 }}
-              variants={fadeUp}
-            >
-              <div>
-                <span className="section-meta">01 — Why Riverside</span>
-                <h2 className="section-title">Three reasons to consider the address.</h2>
-              </div>
-              <p className="body-text">
-                An investment case built around location, demand and choice —
-                rather than a single return figure.
-              </p>
-            </motion.div>
-
-            <div className="thesis-grid">
-              {highlights.map((item, index) => (
-                <motion.article
-                  key={item.number}
-                  className="thesis-card"
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, amount: 0.2 }}
-                  custom={index * 0.15}
-                  variants={fadeStagger}
-                >
-                  <span className="thesis-number">{item.number}</span>
-                  <h3 className="thesis-title">{item.title}</h3>
-                  <p className="thesis-text">{item.text}</p>
-                </motion.article>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* =========================================================
-            ROI TABLE (Dark Prospectus Style)
-            ========================================================= */}
-        <section className="inv-roi">
-          <div className="container">
-            <motion.div
-              className="inv-header-row"
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, amount: 0.2 }}
-              variants={fadeUp}
-            >
-              <div>
-                <span className="section-meta gold-text">02 — Rental Return</span>
-                <h2 className="section-title light-text">Understand the numbers.</h2>
-              </div>
-              <p className="body-text light-text-soft">
-                Indicative rental scenarios across the three Riverside Azure residential typologies.
-              </p>
-            </motion.div>
-
-            <motion.div
-              className="roi-table-wrapper"
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, amount: 0.1 }}
-              variants={fadeUp}
-            >
-              <div className="roi-table-header">
-                <span>UNIT TYPE</span>
-                <span>PRICE FROM</span>
-                <span>FURNISHED</span>
-                <span>UNFURNISHED</span>
-              </div>
-
-              {roiData.map((item) => (
-                <div className="roi-table-row" key={item.id}>
-                  <div className="roi-col-unit">
-                    <span className="roi-short">{item.shortUnit}</span>
-                    <strong className="roi-name">{item.unit}</strong>
-                  </div>
-                  <div className="roi-col">
-                    <span className="roi-label">Purchase price</span>
-                    <strong className="roi-val">{formatKes(item.price)}</strong>
-                  </div>
-                  <div className="roi-col">
-                    <span className="roi-label">Monthly rent · Gross ROI</span>
-                    <strong className="roi-val">{formatKes(item.furnishedRent)} <span className="roi-highlight">{item.furnishedRoi}%</span></strong>
-                    <span className="roi-sub">{item.furnishedPayback} indicative payback</span>
-                  </div>
-                  <div className="roi-col">
-                    <span className="roi-label">Monthly rent · Gross ROI</span>
-                    <strong className="roi-val">{formatKes(item.unfurnishedRent)} <span className="roi-highlight">{item.unfurnishedRoi}%</span></strong>
-                    <span className="roi-sub">{item.unfurnishedPayback} indicative payback</span>
-                  </div>
-                </div>
-              ))}
-            </motion.div>
-
-            <p className="roi-disclaimer">
-              Projected gross ROI is based on indicative monthly rental estimates. Actual returns may vary depending on occupancy, furnishing standard, service charges, management fees, taxes, operating costs and market conditions.
-            </p>
-          </div>
-        </section>
-
-        {/* =========================================================
-            CALCULATOR
-            ========================================================= */}
-        <section className="inv-calculator">
-          <div className="container">
-            <motion.div
-              className="inv-header-row"
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, amount: 0.2 }}
-              variants={fadeUp}
-            >
-              <div>
-                <span className="section-meta">03 — Investment Tool</span>
-                <h2 className="section-title">Explore your rental scenario.</h2>
-              </div>
-              <p className="body-text">
-                Select a residence and rental strategy to see an indicative income and gross return scenario.
-              </p>
-            </motion.div>
-
-            <motion.div
-              className="calc-box"
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, amount: 0.1 }}
-              variants={fadeUp}
-            >
-              <div className="calc-controls-grid">
-                <div className="calc-inputs">
-                  <div className="calc-field">
-                    <label>Residence</label>
-                    <div className="calc-select-wrap">
-                      <select value={selectedUnitId} onChange={(e) => setSelectedUnitId(Number(e.target.value))}>
-                        {roiData.map((item) => <option key={item.id} value={item.id}>{item.unit}</option>)}
-                      </select>
-                    </div>
-                  </div>
-                  <div className="calc-field">
-                    <label>Rental Strategy</label>
-                    <div className="calc-select-wrap">
-                      <select value={rentalType} onChange={(e) => setRentalType(e.target.value)}>
-                        <option value="furnished">Furnished</option>
-                        <option value="unfurnished">Unfurnished</option>
-                      </select>
-                    </div>
-                  </div>
-                </div>
+							<motion.div
+								className="inv-copy"
+								initial="hidden"
+								whileInView="visible"
+								viewport={{ once: true, amount: 0.2 }}
+								custom={0.15}
+								variants={fadeStagger}
+							>
+								<p className="lead-text">
+									The value of premium off-plan apartments in Riverside Nairobi is
+									shaped by more than its purchase price.
+								</p>
+								<p className="body-text">
+									Location, tenant demand, usability, rental strategy, and the
+									quality of the underlying architecture all influence an asset's
+									long-term ROI potential.
+								</p>
+								<p className="body-text">
+									Riverside Azure is positioned perfectly at 25 Riverside Drive,
+									giving investors premier access to premium off plan properties in a
+									historic upscale neighborhood
+									<Link to="/units" className="body-link">
+                  {" "}
+                    view apartment options
+                  </Link>
+                  {" "}
+                  while offering a contemporary residential product designed for
+                  modern urban living.
+								</p>
                 
-                <div className="calc-reference">
-                  <span className="ref-label">Selected Residence</span>
-                  <strong className="ref-name">{selectedUnit.unit}</strong>
-                  <span className="ref-price">From {formatKes(selectedUnit.price)}</span>
-                </div>
-              </div>
+								<div className="inv-signature">
+									<span className="gold-rule" />
+									<span>25 Riverside Drive · Nairobi</span>
+								</div>
+							</motion.div>
+						</div>
+					</div>
+				</section>
 
-              <div className="calc-results-grid">
-                <div className="calc-result calc-highlight">
-                  <span className="res-label">Est. Monthly Rent</span>
-                  <strong className="res-val">{formatKes(monthlyRent)}</strong>
-                </div>
-                <div className="calc-result">
-                  <span className="res-label">Projected Annual Income</span>
-                  <strong className="res-val">{formatKes(annualIncome)}</strong>
-                </div>
-                <div className="calc-result">
-                  <span className="res-label">Est. Gross ROI</span>
-                  <strong className="res-val">{grossRoi}%</strong>
-                </div>
-                <div className="calc-result">
-                  <span className="res-label">Indicative Payback</span>
-                  <strong className="res-val">{paybackPeriod}</strong>
-                </div>
-              </div>
+				{/* =========================================================
+					THESIS (Highlights)
+					========================================================= */}
+				<section className="inv-thesis">
+					<div className="container">
+						<motion.div
+							className="inv-header-row"
+							initial="hidden"
+							whileInView="visible"
+							viewport={{ once: true, amount: 0.2 }}
+							variants={fadeUp}
+						>
+							<div>
+								<span className="section-meta">01 — Why Riverside</span>
+								<h2 className="section-title">
+									Three reasons to consider the address.
+								</h2>
+							</div>
+							<p className="body-text">
+								An investment case built around location, demand and choice —
+								rather than a single return figure.
+							</p>
+						</motion.div>
 
-              <div className="calc-footer">
-                <span className="calc-footer-note">Based on indicative {rentalType} rental assumptions.</span>
-                <button type="button" onClick={onCtaClick} className="btn-text">
-                  Request Full Details ↗
-                </button>
-              </div>
-            </motion.div>
-          </div>
-        </section>
+						<div className="thesis-grid">
+							{highlights.map((item, index) => (
+								<motion.article
+									key={item.number}
+									className="thesis-card"
+									initial="hidden"
+									whileInView="visible"
+									viewport={{ once: true, amount: 0.2 }}
+									custom={index * 0.15}
+									variants={fadeStagger}
+								>
+									<span className="thesis-number">{item.number}</span>
+									<h3 className="thesis-title">{item.title}</h3>
+									<p className="thesis-text">{item.text}</p>
+								</motion.article>
+							))}
+						</div>
+					</div>
+				</section>
 
-        {/* =========================================================
-            SCENARIOS (Editorial Cards)
-            ========================================================= */}
-        <section className="inv-scenarios">
-          <div className="container">
-            <motion.div
-              className="inv-header-row"
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, amount: 0.2 }}
-              variants={fadeUp}
-            >
-              <div>
-                <span className="section-meta">04 — Income Scenarios</span>
-                <h2 className="section-title">Different homes. Different strategies.</h2>
-              </div>
-              <p className="body-text">
-                The right unit depends on your intended holding strategy,
-                capital position and target tenant profile.
-              </p>
-            </motion.div>
+				{/* =========================================================
+					ROI TABLE (Dark Prospectus Style)
+					========================================================= */}
+				<section className="inv-roi">
+					<div className="container">
+						<motion.div
+							className="inv-header-row"
+							initial="hidden"
+							whileInView="visible"
+							viewport={{ once: true, amount: 0.2 }}
+							variants={fadeUp}
+						>
+							<div>
+								<span className="section-meta gold-text">02 — Rental Return</span>
+								<h2 className="section-title light-text">
+									Understand the numbers.
+								</h2>
+							</div>
+							<p className="body-text light-text-soft">
+								Indicative rental scenarios across the three Riverside Azure
+								residential typologies.
+							</p>
+						</motion.div>
 
-            <div className="scenario-grid">
-              {roiData.map((item, index) => (
-                <motion.article
-                  key={item.id}
-                  className={`scenario-card ${index === 1 ? 'scenario-card-featured' : ''}`}
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, amount: 0.2 }}
-                  custom={index * 0.15}
-                  variants={fadeStagger}
-                >
-                  <div className="scenario-top">
-                    <span>{item.shortUnit}</span>
-                    <span>{item.unit}</span>
-                  </div>
-                  <h3 className="scenario-title">
-                    {index === 0 ? "Accessible entry point." : index === 1 ? "Balanced residential asset." : "A larger legacy residence."}
-                  </h3>
-                  <div className="scenario-divider" />
-                  <div className="scenario-stats">
-                    <div className="stat-row">
-                      <span className="stat-label">Furnished ROI</span>
-                      <strong className="stat-val">{item.furnishedRoi}%</strong>
-                    </div>
-                    <div className="stat-row">
-                      <span className="stat-label">Unfurnished ROI</span>
-                      <strong className="stat-val">{item.unfurnishedRoi}%</strong>
-                    </div>
-                  </div>
-                  <div className="scenario-bottom">
-                    From {formatKes(item.price)}
-                  </div>
-                </motion.article>
-              ))}
-            </div>
-          </div>
-        </section>
+						<motion.div
+							className="roi-table-wrapper"
+							initial="hidden"
+							whileInView="visible"
+							viewport={{ once: true, amount: 0.1 }}
+							variants={fadeUp}
+						>
+							<div className="roi-table-header">
+								<span>UNIT TYPE</span>
+								<span>PRICE FROM</span>
+								<span>FURNISHED</span>
+								<span>UNFURNISHED</span>
+							</div>
 
-        {/* =========================================================
-            FINAL CTA
-            ========================================================= */}
-        <section className="inv-cta">
-          <div className="container">
-            <motion.div
-              className="inv-cta-content"
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, amount: 0.3 }}
-              variants={fadeUp}
-            >
-              <span className="section-meta gold-text">Riverside Azure</span>
-              <h2 className="section-title light-text">Invest in the address.<br />Live in the value.</h2>
-              <p className="body-text light-text-soft">
-                Speak with our team for current pricing, floor plans, payment options and the complete investment pack.
-              </p>
-              <button type="button" onClick={onCtaClick} className="btn-solid-cta">
-                Request Investment Pack
-              </button>
-            </motion.div>
-          </div>
-        </section>
-      </main>
+							{roiData.map((item) => (
+								<div className="roi-table-row" key={item.id}>
+									<div className="roi-col-unit">
+										<span className="roi-short">{item.shortUnit}</span>
+										<strong className="roi-name">{item.unit}</strong>
+									</div>
+									<div className="roi-col">
+										<span className="roi-label">Purchase price</span>
+										<strong className="roi-val">
+											{formatKes(item.price)}
+										</strong>
+									</div>
+									<div className="roi-col">
+										<span className="roi-label">
+											Monthly rent · Gross ROI
+										</span>
+										<strong className="roi-val">
+											{formatKes(item.furnishedRent)}{" "}
+											<span className="roi-highlight">
+												{item.furnishedRoi}%
+											</span>
+										</strong>
+										<span className="roi-sub">
+											{item.furnishedPayback} indicative payback
+										</span>
+									</div>
+									<div className="roi-col">
+										<span className="roi-label">
+											Monthly rent · Gross ROI
+										</span>
+										<strong className="roi-val">
+											{formatKes(item.unfurnishedRent)}{" "}
+											<span className="roi-highlight">
+												{item.unfurnishedRoi}%
+											</span>
+										</strong>
+										<span className="roi-sub">
+											{item.unfurnishedPayback} indicative payback
+										</span>
+									</div>
+								</div>
+							))}
+						</motion.div>
 
-      {/* =========================================================
-          STYLES (Updated with Josefin Sans & Montserrat)
-          ========================================================= */}
-      <style>{`
+						<p className="roi-disclaimer">
+							Projected gross ROI is based on indicative monthly rental estimates.
+							Actual returns may vary depending on occupancy, furnishing standard,
+							service charges, management fees, taxes, operating costs and market
+							conditions.
+						</p>
+					</div>
+				</section>
+
+				{/* =========================================================
+					CALCULATOR
+					========================================================= */}
+				<section className="inv-calculator">
+					<div className="container">
+						<motion.div
+							className="inv-header-row"
+							initial="hidden"
+							whileInView="visible"
+							viewport={{ once: true, amount: 0.2 }}
+							variants={fadeUp}
+						>
+							<div>
+								<span className="section-meta">03 — Investment Tool</span>
+								<h2 className="section-title">
+									Explore your rental scenario.
+								</h2>
+							</div>
+							<p className="body-text">
+								Select a residence and rental strategy to see an indicative income
+								and gross return scenario.
+							</p>
+						</motion.div>
+
+						<motion.div
+							className="calc-box"
+							initial="hidden"
+							whileInView="visible"
+							viewport={{ once: true, amount: 0.1 }}
+							variants={fadeUp}
+						>
+							<div className="calc-controls-grid">
+								<div className="calc-inputs">
+									<div className="calc-field">
+										<label>Residence</label>
+										<div className="calc-select-wrap">
+											<select
+												value={selectedUnitId}
+												onChange={(e) =>
+													setSelectedUnitId(Number(e.target.value))
+												}
+											>
+												{roiData.map((item) => (
+													<option key={item.id} value={item.id}>
+														{item.unit}
+													</option>
+												))}
+											</select>
+										</div>
+									</div>
+									<div className="calc-field">
+										<label>Rental Strategy</label>
+										<div className="calc-select-wrap">
+											<select
+												value={rentalType}
+												onChange={(e) => setRentalType(e.target.value)}
+											>
+												<option value="furnished">Furnished</option>
+												<option value="unfurnished">Unfurnished</option>
+											</select>
+										</div>
+									</div>
+								</div>
+
+								<div className="calc-reference">
+									<span className="ref-label">Selected Residence</span>
+									<strong className="ref-name">{selectedUnit.unit}</strong>
+									<span className="ref-price">
+										From {formatKes(selectedUnit.price)}
+									</span>
+								</div>
+							</div>
+
+							<div className="calc-results-grid">
+								<div className="calc-result calc-highlight">
+									<span className="res-label">Est. Monthly Rent</span>
+									<strong className="res-val">
+										{formatKes(monthlyRent)}
+									</strong>
+								</div>
+								<div className="calc-result">
+									<span className="res-label">Projected Annual Income</span>
+									<strong className="res-val">
+										{formatKes(annualIncome)}
+									</strong>
+								</div>
+								<div className="calc-result">
+									<span className="res-label">Est. Gross ROI</span>
+									<strong className="res-val">{grossRoi}%</strong>
+								</div>
+								<div className="calc-result">
+									<span className="res-label">Indicative Payback</span>
+									<strong className="res-val">{paybackPeriod}</strong>
+								</div>
+							</div>
+
+							<div className="calc-footer">
+								<span className="calc-footer-note">
+									Based on indicative {rentalType} rental assumptions.
+								</span>
+								<button type="button" onClick={onCtaClick} className="btn-text">
+									Request Full Details ↗
+								</button>
+							</div>
+						</motion.div>
+					</div>
+				</section>
+
+				{/* =========================================================
+					SCENARIOS (Editorial Cards)
+					========================================================= */}
+				<section className="inv-scenarios">
+					<div className="container">
+						<motion.div
+							className="inv-header-row"
+							initial="hidden"
+							whileInView="visible"
+							viewport={{ once: true, amount: 0.2 }}
+							variants={fadeUp}
+						>
+							<div>
+								<span className="section-meta">04 — Income Scenarios</span>
+								<h2 className="section-title">
+									Different homes. Different strategies.
+								</h2>
+							</div>
+							<p className="body-text">
+								The right unit depends on your intended holding strategy,
+								capital position and target tenant profile.
+							</p>
+						</motion.div>
+
+						<div className="scenario-grid">
+							{roiData.map((item, index) => (
+								<motion.article
+									key={item.id}
+									className={`scenario-card ${
+										index === 1 ? "scenario-card-featured" : ""
+									}`}
+									initial="hidden"
+									whileInView="visible"
+									viewport={{ once: true, amount: 0.2 }}
+									custom={index * 0.15}
+									variants={fadeStagger}
+								>
+									<div className="scenario-top">
+										<span>{item.shortUnit}</span>
+										<span>{item.unit}</span>
+									</div>
+									<h3 className="scenario-title">
+										{index === 0
+											? "Accessible entry point."
+											: index === 1
+											? "Balanced residential asset."
+											: "A larger legacy residence."}
+									</h3>
+									<div className="scenario-divider" />
+									<div className="scenario-stats">
+										<div className="stat-row">
+											<span className="stat-label">Furnished ROI</span>
+											<strong className="stat-val">
+												{item.furnishedRoi}%
+											</strong>
+										</div>
+										<div className="stat-row">
+											<span className="stat-label">Unfurnished ROI</span>
+											<strong className="stat-val">
+												{item.unfurnishedRoi}%
+											</strong>
+										</div>
+									</div>
+									<div className="scenario-bottom">
+										From {formatKes(item.price)}
+									</div>
+								</motion.article>
+							))}
+						</div>
+					</div>
+				</section>
+
+				{/* =========================================================
+					FINAL CTA
+					========================================================= */}
+				<section className="inv-cta">
+					<div className="container">
+						<motion.div
+							className="inv-cta-content"
+							initial="hidden"
+							whileInView="visible"
+							viewport={{ once: true, amount: 0.3 }}
+							variants={fadeUp}
+						>
+							<span className="section-meta gold-text">Riverside Azure</span>
+							<h2 className="section-title light-text">
+								Invest in the address.
+								<br />
+								Live in the value.
+							</h2>
+							<p className="body-text light-text-soft">
+								Speak with our team for current pricing, floor plans, payment
+								options and the complete investment pack.
+							</p>
+							<button
+								type="button"
+								onClick={onCtaClick}
+								className="btn-solid-cta"
+							>
+								Request Investment Pack
+							</button>
+						</motion.div>
+					</div>
+				</section>
+			</main>
+
+			{/* =========================================================
+				STYLES (Updated with Josefin Sans & Montserrat)
+				========================================================= */}
+			<style>{`
         @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
 
         :root {
@@ -1214,8 +1327,8 @@ const InvestmentPage = ({ onCtaClick }) => {
           }
         }
       `}</style>
-    </>
-  );
+		</>
+	);
 };
 
 export default InvestmentPage;

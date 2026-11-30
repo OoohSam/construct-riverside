@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { units } from "../data/apartments";
 import ApartmentEnquiry from "../components/ApartmentEnquiry";
 import ApartmentAmenities from "../components/ApartmentAmenities";
+import Seo from "../components/Seo";
 
 const fallbackImage = "/JNCBROTHERS.png";
 
@@ -12,7 +13,15 @@ function ApartmentDetails({ unit, onOpenModal }) {
   const images = unit.images?.length ? unit.images : [fallbackImage];
 
   return (
-    <section className="apartment-category">
+    <>
+      <Seo
+        title={`${unit.beds} Apartments for Sale in Riverside, Nairobi | Riverside Azure`}
+        description={`Explore ${unit.beds.toLowerCase()} apartments for sale in Riverside, Nairobi at Riverside Azure, including layouts, pricing and living details.`}
+        canonicalPath={`/units/${unit.slug}`}
+        ogTitle={`${unit.beds} Apartments for Sale in Riverside, Nairobi | Riverside Azure`}
+        ogDescription={`Discover ${unit.beds.toLowerCase()} apartments in Riverside, Nairobi with Riverside Azure and explore the residences at 25 Riverside Drive.`}
+      />
+      <section className="apartment-category">
       <nav aria-label="Breadcrumb" className="apartment-breadcrumb">
         <Link to="/">Home</Link>
         <span aria-hidden="true"> / </span>
@@ -60,7 +69,7 @@ function ApartmentDetails({ unit, onOpenModal }) {
               >
                 <img
                   src={image}
-                  alt=""
+                  alt={`${unit.beds} apartment thumbnail at Riverside Azure`}
                   loading="lazy"
                   onError={(event) => {
                     event.currentTarget.onerror = null;
@@ -477,6 +486,7 @@ function ApartmentDetails({ unit, onOpenModal }) {
 }
       `}</style>
     </section>
+    </>
   );
 }
 

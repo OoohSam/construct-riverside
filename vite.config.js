@@ -4,12 +4,15 @@ import { visualizer } from 'rollup-plugin-visualizer'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(),
-        visualizer({
-      open: true, // auto open report
+  plugins: [
+    react(),
+    visualizer({
+      open: false,
       gzipSize: true,
-      brotliSize: true
-    })
+      brotliSize: true,
+    }),
   ],
-  
+  build: {
+    target: 'esnext',
+  },
 })

@@ -11,11 +11,11 @@ function Home({ onOpenModal }) {
     <>
       {/* SEO: define the homepage metadata for the primary property search intent. */}
       <Seo
-        title="Luxury Apartments for Sale in Nairobi | Riverside Azure"
-        description="Riverside Azure is a growing name among real estate companies in Nairobi, offering premium off-plan apartments and residential projects in Riverside. Explore 1, 2 and 3-bedroom residences at 25 Riverside Drive."
+        title="Luxury Apartments in Riverside, Nairobi | Riverside Azure"
+        description="Explore premium 1, 2 and 3 bedroom apartments in Riverside, Nairobi. Riverside Azure offers contemporary residences and residential living at 25 Riverside Drive."
         canonicalPath="/"
-        ogTitle="Luxury Apartments for Sale in Nairobi | Riverside Azure"
-        ogDescription="Explore premium off-plan apartments and residential projects in Nairobi with Riverside Azure at 25 Riverside Drive, Riverside."
+        ogTitle="Luxury Apartments in Riverside, Nairobi | Riverside Azure"
+        ogDescription="Discover premium apartments in Riverside, Nairobi with Riverside Azure, including 1, 2 and 3 bedroom residences at 25 Riverside Drive."
       />
 
       <main style={{ width: "100%", overflowX: "hidden" }}>

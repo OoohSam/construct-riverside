@@ -170,7 +170,7 @@ const BlogPost = () => {
           >
             <img
               src={post.image}
-              alt={post.title}
+              alt="Riverside Azure editorial feature for a Nairobi property and investment article"
               style={styles.heroImage}
             />
 

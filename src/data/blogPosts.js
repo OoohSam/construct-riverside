@@ -4,6 +4,7 @@ import heroImage3 from "../assets/hero/More-than-beautiful.webp";
 import heroImage4 from "../assets/hero/Mornin-balcony.webp";
 import heroImageOffPlan from "../assets/hero/off_plan_appartments_nairobi.jpeg";
 import heroImage5 from "../assets/hero/GATE.png";
+import heroImage6 from "../assets/hero/Riverside Azure Development.jpg.jpeg";
 const blogPosts = [
   {
     id: 4,
@@ -1720,6 +1721,214 @@ const blogPosts = [
       "Location, apartment size, building quality, amenities, management and investment potential should all be considered before making a decision.",
 
       "For buyers exploring premium apartments in Riverside, Riverside Azure offers 1-, 2- and 3-bedroom residences designed around modern urban living on Riverside Drive.",
+    ],
+  },
+  {
+    id: 5,
+    slug: "off-plan-apartments-riverside-nairobi-payment-plan-guide",
+
+    title:
+      "How Off-Plan Apartment Payment Plans Work in Riverside Nairobi (2026–2028 Guide)",
+
+    excerpt:
+      "A clear guide to off-plan apartments in Riverside Nairobi, including 2026–2028 payment milestones, key buyer checks, investment considerations and homes starting from KSh 7.9M.",
+
+    category: "Buying Guide",
+
+    date: "November 21, 2026",
+
+    readTime: "8 min read",
+
+    image: heroImage6,
+
+    featured: false,
+
+    seoTitle:
+      "Off-Plan Apartments in Riverside Nairobi: 2026–2028 Payment Plan Guide",
+
+    seoDescription:
+      "Looking for off-plan apartments in Riverside Nairobi? Learn how flexible 2026–2028 payment plans work, capital appreciation benefits, and pricing starting from KSh 7.9M at Riverside Azure.",
+
+    sections: [
+      {
+        heading: null,
+
+        blocks: [
+          {
+            type: "paragraph",
+            text:
+              "Buying off-plan apartments in Riverside Nairobi has become an increasingly practical way for homeowners, local investors and members of the Kenyan diaspora to enter one of the city’s established residential addresses without paying the full purchase price upfront.",
+          },
+          {
+            type: "paragraph",
+            text:
+              "Located along leafy Riverside Drive, near Westlands, Chiromo and Nairobi’s diplomatic and corporate hubs, Riverside offers a quiet residential setting with convenient access to major parts of the city. If you are considering a purchase ahead of a 2028 handover, it is important to understand how an off-plan payment plan in Nairobi works, what benefits may apply and what to verify before signing.",
+          },
+        ],
+      },
+
+      {
+        heading: "What Does Buying Off-Plan Mean in Nairobi?",
+
+        blocks: [
+          {
+            type: "paragraph",
+            text:
+              "Purchasing an apartment off-plan means reserving and buying a unit directly from the developer while the project is still under construction. Instead of paying the full property value on day one or arranging a full mortgage immediately, the buyer secures the current launch price and pays in structured installments linked to agreed construction milestones.",
+          },
+          {
+            type: "paragraph",
+            text:
+              "At Riverside Azure, a residential development at 25 Riverside Drive scheduled for completion in 2028, buying off-plan allows buyers to reserve one-, two- or three-bedroom residences starting from KSh 7.9 million, subject to unit availability and current sales terms.",
+          },
+        ],
+      },
+
+      {
+        heading: "Typical Structure of an Off-Plan Payment Plan in Nairobi",
+
+        blocks: [
+          {
+            type: "paragraph",
+            text:
+              "Exact terms vary by unit size and buyer preference, but a reputable off-plan payment plan in Nairobi is usually based on transparent, milestone-linked stages:",
+          },
+          {
+            type: "numbered-list",
+            items: [
+              "Reservation and booking fee: Select your preferred floor, unit layout and orientation, then pay the initial booking deposit that takes the unit off the market.",
+              "Sale agreement deposit: After your legal representative reviews the offer letter and sale agreement, complete the initial deposit within the agreed window, commonly 14 to 30 days.",
+              "Staggered construction installments: Pay the remaining balance across the construction timeline from 2026 to 2028, with payments aligned to verifiable stages such as foundation works, structural progress, internal finishes and external work.",
+              "Final handover balance: Pay the outstanding balance upon practical completion and handover of the keys in 2028, subject to the contractual terms.",
+            ],
+          },
+          {
+            type: "paragraph",
+            text:
+              "Always request a customized payment schedule from the developer’s sales team. Quarterly or semi-annual arrangements may be available for salaried buyers and diaspora investors, depending on the unit and current developer terms.",
+          },
+        ],
+      },
+
+      {
+        heading: "Potential Benefits of Buying Off-Plan in Riverside Drive",
+
+        blocks: [
+          {
+            type: "subheading",
+            text: "Potential Capital Appreciation Before Handover",
+          },
+          {
+            type: "paragraph",
+            text:
+              "Off-plan pricing may be lower than completed property values at the time of purchase. As construction progresses and market conditions change, a property can appreciate before handover. However, appreciation is not guaranteed and should be assessed using comparable projects, the purchase price and realistic resale assumptions.",
+          },
+          {
+            type: "subheading",
+            text: "A Payment Schedule Spread Across Construction",
+          },
+          {
+            type: "paragraph",
+            text:
+              "A structured developer payment plan may allow buyers to spread payments across the construction period rather than committing the full purchase price immediately. This differs from mortgage financing and may avoid commercial interest charges, although buyer obligations and contractual terms should still be reviewed carefully.",
+          },
+          {
+            type: "subheading",
+            text: "First Choice of Views and Layouts",
+          },
+          {
+            type: "paragraph",
+            text:
+              "Early buyers often have more choice when selecting upper-floor units, corner layouts, preferred orientations and views over Riverside’s greenery. Availability becomes more limited as a development sells and construction advances.",
+          },
+          {
+            type: "subheading",
+            text: "Corporate and Expatriate Rental Demand",
+          },
+          {
+            type: "paragraph",
+            text:
+              "Riverside is close to embassies, international organizations, United Nations offices and multinational headquarters. Apartments for sale in Riverside Nairobi may appeal to corporate tenants and expatriate residents, although actual rental income depends on unit quality, asking rent, demand, vacancy periods and professional management.",
+          },
+        ],
+      },
+
+      {
+        heading: "Checklist Before You Buy Off-Plan in Kenya",
+
+        blocks: [
+          {
+            type: "paragraph",
+            text:
+              "To buy an off-plan apartment in Kenya with greater confidence, verify the following before committing:",
+          },
+          {
+            type: "list",
+            items: [
+              "Developer track record and site progress: Visit 25 Riverside Drive where possible or request documented construction updates and live project information.",
+              "Clear title and approvals: Confirm the relevant ownership documents and valid Nairobi City County and NEMA approvals before signing.",
+              "Transparent sale agreement: Ask an independent Kenyan property advocate to review the offer letter, sale agreement, completion timeline, payment obligations and defect liability period.",
+              "Construction and handover terms: Understand what happens if work is delayed, specifications change or practical completion takes longer than expected.",
+              "Amenities and operating costs: Review the swimming pool, gym, security, backup power, water systems, lifts and common areas, together with anticipated service charges and management arrangements.",
+              "Full purchase cost: Consider the deposit, installment schedule, legal fees, taxes, registration costs, parking, furnishing and service charges where applicable.",
+            ],
+          },
+        ],
+      },
+
+      {
+        heading: "Explore Off-Plan Residences at 25 Riverside Drive",
+
+        blocks: [
+          {
+            type: "paragraph",
+            text:
+              "Buyers looking for apartments completing in 2028 in Nairobi can explore the one-, two- and three-bedroom residences at Riverside Azure. Review current floor plans, stated floor areas, unit specifications, availability and payment terms directly with the sales team before making a decision.",
+          },
+          {
+            type: "list",
+            items: [
+              "View available layouts and starting prices: Riverside Azure offers 1-, 2- and 3-bedroom units starting from KSh 7.9 million, subject to availability and the latest sales terms.",
+              "Review property investment considerations: Compare purchase costs, realistic rental assumptions, service charges and holding periods using the Riverside Azure investment information.",
+              "Request a custom payment schedule: Contact the Riverside Azure sales team to discuss a payment arrangement, book a private site visit or arrange a virtual consultation.",
+            ],
+          },
+        ],
+      },
+    ],
+
+    faqs: [
+      {
+        question: "How does an off-plan apartment payment plan in Nairobi work?",
+        answer:
+          "The buyer reserves a unit, signs the agreed sale documents and pays the balance in stages linked to a booking fee, initial deposit and construction milestones. The final balance is normally due at completion and handover, subject to the sale agreement.",
+      },
+      {
+        question: "Can I buy off-plan apartments in Riverside Nairobi before 2028?",
+        answer:
+          "Buyers may be able to reserve selected units before completion, depending on current availability and the developer’s sales terms. Confirm the latest inventory and payment schedule directly with Riverside Azure.",
+      },
+      {
+        question: "How much deposit is normally required to buy off-plan?",
+        answer:
+          "Requirements vary by development and unit, and may commonly range from a booking fee followed by a 20% to 30% sale agreement deposit. Always obtain the exact schedule in writing.",
+      },
+      {
+        question: "Are apartments completing in 2028 in Nairobi good investments?",
+        answer:
+          "They may suit buyers seeking a construction-period payment plan or long-term ownership, but returns are not guaranteed. Compare the purchase price, location, likely rental demand, operating costs and resale market before deciding.",
+      },
+      {
+        question: "What should an independent lawyer check before I buy off-plan?",
+        answer:
+          "A property advocate should review ownership documents, approval status, the sale agreement, payment conditions, completion provisions, refund or termination terms and the buyer’s contractual rights.",
+      },
+    ],
+
+    conclusion: [
+      "An off-plan apartment payment plan can make it easier to enter the Riverside property market by spreading payments across a defined construction period.",
+      "The payment structure should always be assessed alongside the developer’s track record, title and approvals, sale agreement, service charges and realistic investment assumptions.",
+      "For buyers considering Riverside Azure, the next step is to confirm current availability, unit pricing and a tailored payment schedule before arranging a site visit or virtual consultation.",
     ],
   },
 ];

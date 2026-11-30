@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { units } from "../data/apartments";
 import { Link } from "react-router-dom";
+import Seo from "../components/Seo";
 
 
 const fallbackImage = "/JNCBROTHERS.png";
@@ -77,6 +78,13 @@ const Units = ({ onOpenModal, onInquire }) => {
 
   return (
     <>
+      <Seo
+        title="Apartments for Sale in Riverside, Nairobi | Riverside Azure"
+        description="Explore 1, 2 and 3 bedroom apartments for sale in Riverside, Nairobi. Discover available residences, layouts and the Riverside Azure living experience."
+        canonicalPath="/units"
+        ogTitle="Apartments for Sale in Riverside, Nairobi | Riverside Azure"
+        ogDescription="Browse premium apartments in Riverside Nairobi, including 1, 2 and 3 bedroom residences at Riverside Azure."
+      />
       <main className="units-page">
         {/* =====================================================
             PAGE INTRO
@@ -92,8 +100,8 @@ const Units = ({ onOpenModal, onInquire }) => {
                 Riverside Azure · Residences
               </motion.span>
               <motion.h1 className="heading-xl" variants={fadeUp}>
-                Designed for<br />
-                <span className="text-muted">the way you live.</span>
+                Apartments for Sale<br />
+                <span className="text-muted">in Riverside Nairobi.</span>
               </motion.h1>
               <motion.p className="hero-subtitle" variants={fadeUp}>
                 A considered collection of one, two and three-bedroom residences 
