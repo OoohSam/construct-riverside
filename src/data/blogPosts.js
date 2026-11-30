@@ -192,853 +192,853 @@ const blogPosts = [
       "For buyers exploring Riverside Azure apartments, the next step is to review current unit details, pricing and payment terms at 25 Riverside Drive and decide whether the development matches their needs.",
     ],
   },
-  {
-    id: 1,
-    slug: "off-plan-property-investment-in-kenya",
-
-    title: "Off-Plan Property Investment in Kenya & What Buyers Should Know",
-
-    excerpt:
-      "A practical guide to the benefits, risks, due diligence, pricing and rental-return considerations involved in buying off-plan property in Kenya.",
-
-    category: "Buying Guide",
-
-    date: "August 13, 2026",
-
-    readTime: "7 min read",
-
-    image: heroImage2,
-
-    featured: true,
-
-    seoTitle:
-      "Off-Plan Property Investment in Kenya: What Buyers Should Know | Riverside Azure",
-
-    seoDescription:
-      "Learn what buyers should know about off-plan property investment in Kenya, including payment plans, due diligence, risks, rental yield and buying in Riverside, Nairobi.",
-
-    sections: [
-      {
-        heading: null,
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "Off-plan property investment in Kenya offers buyers an opportunity to purchase an apartment before construction is complete. For many property buyers in Nairobi, this can provide access to structured payment plans, a wider choice of units and potential long-term property appreciation.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "However, buying off-plan is a significant investment. Understanding the benefits, risks and due diligence required can help you make a more informed decision.",
-          },
-        ],
-      },
-
-      {
-        heading: "What Is Off-Plan Property?",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "An off-plan property is an apartment or development purchased before construction is completed.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Instead of viewing a finished property, buyers make their decision based on the development's architectural plans, floor plans, specifications, finishes, amenities and contractual terms.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Off-plan apartments are increasingly available across Nairobi, including premium neighborhoods such as Riverside, Westlands, Kilimani, Kileleshwa and Lavington.",
-          },
-        ],
-      },
-
-      {
-        heading: "Why Invest in an Off-Plan Apartment?",
-
-        blocks: [
-          {
-            type: "subheading",
-            text: "Structured Payment Plans",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "One of the key benefits of buying off-plan can be the ability to spread payments throughout the construction period, depending on the developer's terms.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "This can give buyers more time to plan their finances compared with purchasing a completed property.",
-          },
-
-          {
-            type: "subheading",
-            text: "Greater Choice of Units",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Buying earlier in a development can provide a wider choice of apartments, including different floors, layouts, views and unit sizes.",
-          },
-
-          {
-            type: "subheading",
-            text: "Potential Capital Appreciation",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "As construction progresses, property values may increase depending on market conditions, location and demand.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "However, appreciation is not guaranteed. Buyers should assess the property's fundamentals rather than relying solely on projected returns.",
-          },
-        ],
-      },
-
-      {
-        heading: "What Are the Risks of Off-Plan Property Investment?",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Like any property investment, buying off-plan comes with risks.",
-          },
-
-          {
-            type: "subheading",
-            text: "Construction Delays",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Construction may take longer than initially expected. Buyers should understand the expected completion date and the provisions in the sale agreement relating to delays.",
-          },
-
-          {
-            type: "subheading",
-            text: "Developer Risk",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "The developer's track record is an important consideration. Research previous projects, construction quality and delivery history before making a commitment.",
-          },
-
-          {
-            type: "subheading",
-            text: "Changes to Specifications",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Ask for the property's specifications in writing and ensure they are reflected in the relevant contractual documents.",
-          },
-
-          {
-            type: "subheading",
-            text: "Market Changes",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Property prices and rental demand can change. Investors should consider realistic rental and resale scenarios rather than relying only on projected appreciation.",
-          },
-        ],
-      },
-
-      {
-        heading: "How to Conduct Due Diligence Before Buying",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "Before purchasing an off-plan apartment, consider engaging an independent property lawyer.",
-          },
-
-          {
-            type: "paragraph",
-            text: "Key areas to verify include:",
-          },
-
-          {
-            type: "list",
-            items: [
-              "Land ownership",
-              "Official land search",
-              "Relevant development approvals",
-              "Sale agreement",
-              "Apartment specifications",
-              "Payment schedule",
-              "Ownership and title structure",
-              "Developer track record",
-            ],
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "An official land search can help verify registered ownership and identify encumbrances.",
-          },
-        ],
-      },
-
-      {
-        heading: "How Much Does an Off-Plan Apartment Cost in Nairobi?",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "There is no standard price for an off-plan apartment in Nairobi.",
-          },
-
-          {
-            type: "paragraph",
-            text: "Pricing depends on factors including:",
-          },
-
-          {
-            type: "list",
-            items: [
-              "Location",
-              "Apartment size",
-              "Number of bedrooms",
-              "Development quality",
-              "Amenities",
-              "Finishes",
-              "Floor and views",
-              "Developer",
-              "Stage of construction",
-            ],
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "When comparing apartments, consider price per square metre alongside location, amenities, quality, rental demand and potential resale value.",
-          },
-        ],
-      },
-
-      {
-        heading: "How Do You Calculate Rental ROI?",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "If you are purchasing an apartment as an investment, estimate its potential rental yield.",
-          },
-
-          {
-            type: "formula",
-            text:
-              "Gross Rental Yield = Annual Rental Income ÷ Property Purchase Price × 100",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "For example, if a KSh 20 million apartment generates KSh 1.2 million in annual rent, the gross rental yield would be 6%.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Actual returns may be affected by vacancies, service charges, maintenance, management costs, taxes and financing.",
-          },
-        ],
-      },
-
-      {
-        heading: "Why Consider Riverside for Property Investment?",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "Riverside is one of Nairobi's established premium residential neighbourhoods, with convenient access to business districts, lifestyle amenities and other key parts of the city.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "For buyers considering a luxury apartment in Riverside, it is important to evaluate more than just the location.",
-          },
-
-          {
-            type: "paragraph",
-            text: "Consider:",
-          },
-
-          {
-            type: "list",
-            items: [
-              "Purchase price",
-              "Apartment size",
-              "Development quality",
-              "Amenities",
-              "Accessibility",
-              "Developer reputation",
-              "Service charges",
-              "Rental demand",
-              "Resale potential",
-              "Ownership structure",
-            ],
-          },
-        ],
-      },
-
-      {
-        heading: "Questions to Ask Before Buying an Off-Plan Apartment",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Before signing a sale agreement, ask:",
-          },
-
-          {
-            type: "numbered-list",
-            items: [
-              "Who owns the land?",
-              "What approvals are in place?",
-              "What is the expected completion date?",
-              "What happens if construction is delayed?",
-              "What is included in the purchase price?",
-              "What is the payment schedule?",
-              "What will the service charge be?",
-              "What is the ownership and title structure?",
-              "What previous projects has the developer completed?",
-              "Can my lawyer review the sale agreement?",
-            ],
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "These questions can help you understand the investment and identify potential risks before committing your funds.",
-          },
-        ],
-      },
-
-      {
-        heading: "Why Choose Riverside Azure?",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "For buyers looking for luxury apartments in Riverside Nairobi, Riverside Azure offers an opportunity to consider property ownership in one of Nairobi's established premium neighborhoods.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Prospective buyers can explore the development's apartment options, amenities, location, payment options and construction progress before making a decision.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "As with any property purchase, buyers are encouraged to conduct independent legal and financial due diligence.",
-          },
-        ],
-      },
-    ],
-
-    faqs: [
-      {
-        question: "Is off-plan property a good investment in Kenya?",
-        answer:
-          "It can be, provided the property has a strong location, credible developer, competitive pricing, clear documentation and sustainable market demand.",
-      },
-
-      {
-        question: "Is buying an off-plan apartment cheaper?",
-        answer:
-          "Some developments may offer different pricing during the construction period. Buyers should compare the property with similar apartments before deciding whether it offers good value.",
-      },
-
-      {
-        question: "Can I buy an off-plan apartment on a payment plan?",
-        answer:
-          "Many developments offer structured payment plans. The terms vary by developer and should be clearly outlined in the sale agreement.",
-      },
-
-      {
-        question: "What are the biggest risks of buying off-plan property?",
-        answer:
-          "The main risks include construction delays, developer risk, specification changes and changes in property prices or rental demand.",
-      },
-
-      {
-        question: "Should I use a lawyer when buying an off-plan apartment?",
-        answer:
-          "Yes. An independent property lawyer can conduct appropriate due diligence and review the sale agreement before you commit.",
-      },
-    ],
-
-    conclusion: [
-      "Off-plan property investment in Kenya can be an attractive route to property ownership, particularly for buyers interested in new developments in established Nairobi neighbourhoods.",
-
-      "Before purchasing, consider the location, developer, legal documentation, payment plan, construction progress, rental demand and long-term property value.",
-
-      "For buyers exploring luxury off-plan apartments in Riverside, Riverside Azure provides an opportunity to explore modern apartment living in one of Nairobi's sought-after residential locations.",
-    ],
-  },
-  {
-    id: 2,
-    slug: "buying-an-off-plan-apartment-in-nairobi",
-
-    title: "Buying an Off-Plan Apartment in Nairobi: What You Should Know Before You Commit",
-
-    excerpt:
-      "A practical guide to buying an off-plan apartment in Nairobi, covering developer checks, legal documentation, payment plans, location and investment considerations.",
-
-    category: "Buying Guide",
-
-    date: "October 1, 2026",
-
-    readTime: "7 min read",
-
-    image: heroImageOffPlan,
-
-    featured: false,
-
-    seoTitle:
-      "Buying an Off-Plan Apartment in Nairobi: What to Know | Riverside Azure",
-
-    seoDescription:
-      "Considering buying an off-plan apartment in Nairobi? Learn what to check before committing, from the developer and property documents to payment plans, location and investment potential.",
-
-    sections: [
-      {
-        heading: null,
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "Buying an off-plan apartment can be an attractive way to enter Nairobi's property market. Instead of purchasing a completed apartment, you commit to a property while it is still under construction, often with the opportunity to secure an apartment at an earlier stage of development and spread payments over the construction period.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "But buying off-plan should involve more than looking at impressive renders and imagining the finished apartment.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Whether you are buying your first home, looking for a property in Nairobi for rental income or considering a long-term investment, there are several important things to understand before signing a sale agreement.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Here is what to look at.",
-          },
-        ],
-      },
-
-      {
-        heading: "Research the Property Developer",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "One of the first things to investigate when buying an off-plan apartment is the developer behind the project.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Look at their previous developments, delivery history, construction standards and reputation. If they have completed other residential projects, visit them where possible and speak to existing residents or property professionals.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "The question is not simply whether the new development looks good on paper. It is whether the developer has demonstrated the ability to deliver what they promise.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "A developer's track record can give you useful insight into construction quality, project management, timelines and after-sales support.",
-          },
-        ],
-      },
-
-      {
-        heading: "Look Beyond the Architectural Renders",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "Architectural renders are useful because they help you visualize what the completed development may look like. However, they should not be the only basis for your decision.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Ask to see the actual floor plans and understand the size and layout of the apartment you are considering.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Pay attention to:",
-          },
-
-          {
-            type: "list",
-            items: [
-              "The actual apartment size",
-              "Number and positioning of bedrooms",
-              "Natural lighting and ventilation",
-              "Balcony or outdoor space",
-              "Parking arrangements",
-              "Storage",
-              "Finishes and fittings",
-              "Common areas",
-              "Planned amenities",
-            ],
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "It is also important to understand which features shown in marketing materials are included in the purchase and which may be illustrative.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "The render shows you the vision. The specifications tell you what you are actually buying.",
-          },
-        ],
-      },
-
-      {
-        heading: "Verify the Property Documents and Approvals",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "Before committing to an off-plan property in Nairobi, take time to understand the legal and development documentation.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "This may include the property's ownership documents, development approvals, relevant construction approvals and other documentation applicable to the project.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "If you are not familiar with property transactions, consider engaging an independent property lawyer to review the documentation and sale agreement before signing.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Taking this step can help you understand exactly what you are committing to and identify questions that need clarification.",
-          },
-        ],
-      },
-
-      {
-        heading: "Understand the Full Cost of Buying an Apartment",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "The advertised purchase price is an important starting point, but it is not necessarily the full cost of owning the property.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Depending on the development and transaction, you may need to consider costs such as legal fees, taxes, registration-related costs, service charges, parking and furnishing.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Ask for a clear breakdown of the costs associated with purchasing and owning the apartment.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "This is particularly important when comparing different off-plan apartments in Nairobi. A property that appears cheaper initially may not necessarily be the most affordable once all associated costs are considered.",
-          },
-        ],
-      },
-
-      {
-        heading: "Understand the Off-Plan Payment Plan",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "One of the reasons buyers consider off-plan property is the possibility of spreading payments during construction.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "However, don't simply ask how much the deposit is.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Understand:",
-          },
-
-          {
-            type: "list",
-            items: [
-              "The initial booking or deposit requirement",
-              "Payment milestones",
-              "The construction period",
-              "Payment deadlines",
-              "Consequences of delayed payments",
-              "Whether there are flexible payment arrangements",
-              "What happens if the project timeline changes",
-            ],
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Your payment plan should fit your financial position rather than stretching you beyond what you can comfortably manage.",
-          },
-        ],
-      },
-
-      {
-        heading: "Consider the Location Beyond the Address",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "Location remains one of the most important considerations when buying property in Nairobi.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Don't just ask whether the development is in a desirable neighbourhood. Look at what surrounds it and how the area is evolving.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Consider accessibility, roads, proximity to business districts, schools, shopping and lifestyle destinations, security and future development.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "For buyers considering an apartment as an investment, location also influences the property's potential appeal to future tenants or buyers.",
-          },
-        ],
-      },
-
-      {
-        heading: "Think About Who Will Buy or Rent the Property Later",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "If you are purchasing an apartment as an investment, think beyond the day you receive the keys.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Who is likely to rent this property? What type of tenant would find the location convenient? What features would make the apartment attractive compared with other properties in the area?",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "For example, a well-located apartment close to business districts and lifestyle amenities may appeal to professionals looking for convenience and accessibility.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Understanding the potential end user can help you make a more informed investment decision.",
-          },
-        ],
-      },
-
-      {
-        heading: "Follow the Construction Progress",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "One of the advantages of buying from a development that is already under construction is that you can see the project progressing rather than relying entirely on plans and renders.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Construction updates can help you understand how the development is taking shape and provide greater visibility into the project.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "At Riverside Azure, construction is underway along Riverside Drive, Nairobi, with the development taking shape within the established Riverside neighbourhood. The project comprises one, two and three-bedroom residences designed for contemporary urban living.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "For prospective buyers, following construction progress can be an important part of understanding the journey from concept to completed residence.",
-          },
-        ],
-      },
-
-      {
-        heading: "Why Consider Riverside Azure?",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "Located at 25 Riverside Drive, Nairobi, Riverside Azure offers one, two and three-bedroom residences in Riverside, one of Nairobi's established residential and diplomatic neighbourhoods. The development is designed around modern urban living, with amenities including a swimming pool, fully equipped gym, residents' lounge, kids' playroom and convenience store.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "The development also incorporates professional property management, 24-hour security and CCTV surveillance across key common areas.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "For buyers exploring apartments for sale in Riverside Nairobi, the combination of location, residential amenities and contemporary apartment layouts makes it worth considering as part of your property search.",
-          },
-        ],
-      },
-
-      {
-        heading: "Is Buying Off-Plan Right for You?",
-
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "There is no single answer that applies to every buyer.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "The right property will depend on your objectives, budget, preferred location and investment strategy.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Before committing to an off-plan apartment, take time to research the developer, verify the documentation, understand the specifications, calculate the full cost and make sure the payment plan works for you.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Most importantly, don't buy simply because the render looks impressive.",
-          },
-
-          {
-            type: "paragraph",
-            text:
-              "Buy because the property, developer, location and numbers make sense for you.",
-          },
-        ],
-      },
-    ],
-
-    faqs: [
-      {
-        question: "Is buying an off-plan apartment in Nairobi a good idea?",
-        answer:
-          "It can be a good option if the developer has a strong track record, the documentation is clear, the location is sound and the payment plan fits your financial position.",
-      },
-
-      {
-        question: "What should I check before buying off-plan in Nairobi?",
-        answer:
-          "Review the developer's track record, land and development approvals, sale agreement, apartment specifications, payment milestones and the full cost of ownership before signing.",
-      },
-
-      {
-        question: "How do I know if an off-plan property is a good investment?",
-        answer:
-          "Consider the location, expected rental demand, service charges, developer credibility, and whether the purchase price reflects actual value compared with similar properties in the area.",
-      },
-
-      {
-        question: "What are the main risks of buying off-plan?",
-        answer:
-          "The biggest risks are construction delays, changes to specifications, developer performance, and a property that does not match the expected market demand or resale potential.",
-      },
-
-      {
-        question: "Should I use a lawyer when buying an off-plan apartment?",
-        answer:
-          "Yes. An independent property lawyer can review the sale agreement, verify the relevant documents and help you understand your legal exposure before you commit.",
-      },
-    ],
-
-    conclusion: [
-      "Buying an off-plan apartment in Nairobi can offer a way into the market with structured payment options, early access to a development and the possibility of future value growth.",
-
-      "But the decision should be based on due diligence, realistic numbers and the developer's track record, not just the appeal of the marketing material.",
-
-      "If you are considering an apartment in Riverside, Nairobi, understanding the location, specifications, approvals and payment plan can help you decide whether the property is a sound fit for your goals.",
-    ],
-  },
+  // {
+  //   id: 1,
+  //   slug: "off-plan-property-investment-in-kenya",
+
+  //   title: "Off-Plan Property Investment in Kenya & What Buyers Should Know",
+
+  //   excerpt:
+  //     "A practical guide to the benefits, risks, due diligence, pricing and rental-return considerations involved in buying off-plan property in Kenya.",
+
+  //   category: "Buying Guide",
+
+  //   date: "August 13, 2026",
+
+  //   readTime: "7 min read",
+
+  //   image: heroImage2,
+
+  //   featured: true,
+
+  //   seoTitle:
+  //     "Off-Plan Property Investment in Kenya: What Buyers Should Know | Riverside Azure",
+
+  //   seoDescription:
+  //     "Learn what buyers should know about off-plan property investment in Kenya, including payment plans, due diligence, risks, rental yield and buying in Riverside, Nairobi.",
+
+  //   sections: [
+  //     {
+  //       heading: null,
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Off-plan property investment in Kenya offers buyers an opportunity to purchase an apartment before construction is complete. For many property buyers in Nairobi, this can provide access to structured payment plans, a wider choice of units and potential long-term property appreciation.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "However, buying off-plan is a significant investment. Understanding the benefits, risks and due diligence required can help you make a more informed decision.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "What Is Off-Plan Property?",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "An off-plan property is an apartment or development purchased before construction is completed.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Instead of viewing a finished property, buyers make their decision based on the development's architectural plans, floor plans, specifications, finishes, amenities and contractual terms.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Off-plan apartments are increasingly available across Nairobi, including premium neighborhoods such as Riverside, Westlands, Kilimani, Kileleshwa and Lavington.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "Why Invest in an Off-Plan Apartment?",
+
+  //       blocks: [
+  //         {
+  //           type: "subheading",
+  //           text: "Structured Payment Plans",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "One of the key benefits of buying off-plan can be the ability to spread payments throughout the construction period, depending on the developer's terms.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "This can give buyers more time to plan their finances compared with purchasing a completed property.",
+  //         },
+
+  //         {
+  //           type: "subheading",
+  //           text: "Greater Choice of Units",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Buying earlier in a development can provide a wider choice of apartments, including different floors, layouts, views and unit sizes.",
+  //         },
+
+  //         {
+  //           type: "subheading",
+  //           text: "Potential Capital Appreciation",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "As construction progresses, property values may increase depending on market conditions, location and demand.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "However, appreciation is not guaranteed. Buyers should assess the property's fundamentals rather than relying solely on projected returns.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "What Are the Risks of Off-Plan Property Investment?",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text: "Like any property investment, buying off-plan comes with risks.",
+  //         },
+
+  //         {
+  //           type: "subheading",
+  //           text: "Construction Delays",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Construction may take longer than initially expected. Buyers should understand the expected completion date and the provisions in the sale agreement relating to delays.",
+  //         },
+
+  //         {
+  //           type: "subheading",
+  //           text: "Developer Risk",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "The developer's track record is an important consideration. Research previous projects, construction quality and delivery history before making a commitment.",
+  //         },
+
+  //         {
+  //           type: "subheading",
+  //           text: "Changes to Specifications",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Ask for the property's specifications in writing and ensure they are reflected in the relevant contractual documents.",
+  //         },
+
+  //         {
+  //           type: "subheading",
+  //           text: "Market Changes",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Property prices and rental demand can change. Investors should consider realistic rental and resale scenarios rather than relying only on projected appreciation.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "How to Conduct Due Diligence Before Buying",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Before purchasing an off-plan apartment, consider engaging an independent property lawyer.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text: "Key areas to verify include:",
+  //         },
+
+  //         {
+  //           type: "list",
+  //           items: [
+  //             "Land ownership",
+  //             "Official land search",
+  //             "Relevant development approvals",
+  //             "Sale agreement",
+  //             "Apartment specifications",
+  //             "Payment schedule",
+  //             "Ownership and title structure",
+  //             "Developer track record",
+  //           ],
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "An official land search can help verify registered ownership and identify encumbrances.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "How Much Does an Off-Plan Apartment Cost in Nairobi?",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "There is no standard price for an off-plan apartment in Nairobi.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text: "Pricing depends on factors including:",
+  //         },
+
+  //         {
+  //           type: "list",
+  //           items: [
+  //             "Location",
+  //             "Apartment size",
+  //             "Number of bedrooms",
+  //             "Development quality",
+  //             "Amenities",
+  //             "Finishes",
+  //             "Floor and views",
+  //             "Developer",
+  //             "Stage of construction",
+  //           ],
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "When comparing apartments, consider price per square metre alongside location, amenities, quality, rental demand and potential resale value.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "How Do You Calculate Rental ROI?",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "If you are purchasing an apartment as an investment, estimate its potential rental yield.",
+  //         },
+
+  //         {
+  //           type: "formula",
+  //           text:
+  //             "Gross Rental Yield = Annual Rental Income ÷ Property Purchase Price × 100",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "For example, if a KSh 20 million apartment generates KSh 1.2 million in annual rent, the gross rental yield would be 6%.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Actual returns may be affected by vacancies, service charges, maintenance, management costs, taxes and financing.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "Why Consider Riverside for Property Investment?",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Riverside is one of Nairobi's established premium residential neighbourhoods, with convenient access to business districts, lifestyle amenities and other key parts of the city.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "For buyers considering a luxury apartment in Riverside, it is important to evaluate more than just the location.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text: "Consider:",
+  //         },
+
+  //         {
+  //           type: "list",
+  //           items: [
+  //             "Purchase price",
+  //             "Apartment size",
+  //             "Development quality",
+  //             "Amenities",
+  //             "Accessibility",
+  //             "Developer reputation",
+  //             "Service charges",
+  //             "Rental demand",
+  //             "Resale potential",
+  //             "Ownership structure",
+  //           ],
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "Questions to Ask Before Buying an Off-Plan Apartment",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text: "Before signing a sale agreement, ask:",
+  //         },
+
+  //         {
+  //           type: "numbered-list",
+  //           items: [
+  //             "Who owns the land?",
+  //             "What approvals are in place?",
+  //             "What is the expected completion date?",
+  //             "What happens if construction is delayed?",
+  //             "What is included in the purchase price?",
+  //             "What is the payment schedule?",
+  //             "What will the service charge be?",
+  //             "What is the ownership and title structure?",
+  //             "What previous projects has the developer completed?",
+  //             "Can my lawyer review the sale agreement?",
+  //           ],
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "These questions can help you understand the investment and identify potential risks before committing your funds.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "Why Choose Riverside Azure?",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "For buyers looking for luxury apartments in Riverside Nairobi, Riverside Azure offers an opportunity to consider property ownership in one of Nairobi's established premium neighborhoods.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Prospective buyers can explore the development's apartment options, amenities, location, payment options and construction progress before making a decision.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "As with any property purchase, buyers are encouraged to conduct independent legal and financial due diligence.",
+  //         },
+  //       ],
+  //     },
+  //   ],
+
+  //   faqs: [
+  //     {
+  //       question: "Is off-plan property a good investment in Kenya?",
+  //       answer:
+  //         "It can be, provided the property has a strong location, credible developer, competitive pricing, clear documentation and sustainable market demand.",
+  //     },
+
+  //     {
+  //       question: "Is buying an off-plan apartment cheaper?",
+  //       answer:
+  //         "Some developments may offer different pricing during the construction period. Buyers should compare the property with similar apartments before deciding whether it offers good value.",
+  //     },
+
+  //     {
+  //       question: "Can I buy an off-plan apartment on a payment plan?",
+  //       answer:
+  //         "Many developments offer structured payment plans. The terms vary by developer and should be clearly outlined in the sale agreement.",
+  //     },
+
+  //     {
+  //       question: "What are the biggest risks of buying off-plan property?",
+  //       answer:
+  //         "The main risks include construction delays, developer risk, specification changes and changes in property prices or rental demand.",
+  //     },
+
+  //     {
+  //       question: "Should I use a lawyer when buying an off-plan apartment?",
+  //       answer:
+  //         "Yes. An independent property lawyer can conduct appropriate due diligence and review the sale agreement before you commit.",
+  //     },
+  //   ],
+
+  //   conclusion: [
+  //     "Off-plan property investment in Kenya can be an attractive route to property ownership, particularly for buyers interested in new developments in established Nairobi neighbourhoods.",
+
+  //     "Before purchasing, consider the location, developer, legal documentation, payment plan, construction progress, rental demand and long-term property value.",
+
+  //     "For buyers exploring luxury off-plan apartments in Riverside, Riverside Azure provides an opportunity to explore modern apartment living in one of Nairobi's sought-after residential locations.",
+  //   ],
+  // },
+  // {
+  //   id: 2,
+  //   slug: "buying-an-off-plan-apartment-in-nairobi",
+
+  //   title: "Buying an Off-Plan Apartment in Nairobi: What You Should Know Before You Commit",
+
+  //   excerpt:
+  //     "A practical guide to buying an off-plan apartment in Nairobi, covering developer checks, legal documentation, payment plans, location and investment considerations.",
+
+  //   category: "Buying Guide",
+
+  //   date: "October 1, 2026",
+
+  //   readTime: "7 min read",
+
+  //   image: heroImageOffPlan,
+
+  //   featured: false,
+
+  //   seoTitle:
+  //     "Buying an Off-Plan Apartment in Nairobi: What to Know | Riverside Azure",
+
+  //   seoDescription:
+  //     "Considering buying an off-plan apartment in Nairobi? Learn what to check before committing, from the developer and property documents to payment plans, location and investment potential.",
+
+  //   sections: [
+  //     {
+  //       heading: null,
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Buying an off-plan apartment can be an attractive way to enter Nairobi's property market. Instead of purchasing a completed apartment, you commit to a property while it is still under construction, often with the opportunity to secure an apartment at an earlier stage of development and spread payments over the construction period.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "But buying off-plan should involve more than looking at impressive renders and imagining the finished apartment.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Whether you are buying your first home, looking for a property in Nairobi for rental income or considering a long-term investment, there are several important things to understand before signing a sale agreement.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Here is what to look at.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "Research the Property Developer",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "One of the first things to investigate when buying an off-plan apartment is the developer behind the project.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Look at their previous developments, delivery history, construction standards and reputation. If they have completed other residential projects, visit them where possible and speak to existing residents or property professionals.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "The question is not simply whether the new development looks good on paper. It is whether the developer has demonstrated the ability to deliver what they promise.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "A developer's track record can give you useful insight into construction quality, project management, timelines and after-sales support.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "Look Beyond the Architectural Renders",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Architectural renders are useful because they help you visualize what the completed development may look like. However, they should not be the only basis for your decision.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Ask to see the actual floor plans and understand the size and layout of the apartment you are considering.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Pay attention to:",
+  //         },
+
+  //         {
+  //           type: "list",
+  //           items: [
+  //             "The actual apartment size",
+  //             "Number and positioning of bedrooms",
+  //             "Natural lighting and ventilation",
+  //             "Balcony or outdoor space",
+  //             "Parking arrangements",
+  //             "Storage",
+  //             "Finishes and fittings",
+  //             "Common areas",
+  //             "Planned amenities",
+  //           ],
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "It is also important to understand which features shown in marketing materials are included in the purchase and which may be illustrative.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "The render shows you the vision. The specifications tell you what you are actually buying.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "Verify the Property Documents and Approvals",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Before committing to an off-plan property in Nairobi, take time to understand the legal and development documentation.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "This may include the property's ownership documents, development approvals, relevant construction approvals and other documentation applicable to the project.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "If you are not familiar with property transactions, consider engaging an independent property lawyer to review the documentation and sale agreement before signing.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Taking this step can help you understand exactly what you are committing to and identify questions that need clarification.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "Understand the Full Cost of Buying an Apartment",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "The advertised purchase price is an important starting point, but it is not necessarily the full cost of owning the property.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Depending on the development and transaction, you may need to consider costs such as legal fees, taxes, registration-related costs, service charges, parking and furnishing.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Ask for a clear breakdown of the costs associated with purchasing and owning the apartment.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "This is particularly important when comparing different off-plan apartments in Nairobi. A property that appears cheaper initially may not necessarily be the most affordable once all associated costs are considered.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "Understand the Off-Plan Payment Plan",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "One of the reasons buyers consider off-plan property is the possibility of spreading payments during construction.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "However, don't simply ask how much the deposit is.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Understand:",
+  //         },
+
+  //         {
+  //           type: "list",
+  //           items: [
+  //             "The initial booking or deposit requirement",
+  //             "Payment milestones",
+  //             "The construction period",
+  //             "Payment deadlines",
+  //             "Consequences of delayed payments",
+  //             "Whether there are flexible payment arrangements",
+  //             "What happens if the project timeline changes",
+  //           ],
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Your payment plan should fit your financial position rather than stretching you beyond what you can comfortably manage.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "Consider the Location Beyond the Address",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Location remains one of the most important considerations when buying property in Nairobi.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Don't just ask whether the development is in a desirable neighbourhood. Look at what surrounds it and how the area is evolving.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Consider accessibility, roads, proximity to business districts, schools, shopping and lifestyle destinations, security and future development.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "For buyers considering an apartment as an investment, location also influences the property's potential appeal to future tenants or buyers.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "Think About Who Will Buy or Rent the Property Later",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "If you are purchasing an apartment as an investment, think beyond the day you receive the keys.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Who is likely to rent this property? What type of tenant would find the location convenient? What features would make the apartment attractive compared with other properties in the area?",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "For example, a well-located apartment close to business districts and lifestyle amenities may appeal to professionals looking for convenience and accessibility.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Understanding the potential end user can help you make a more informed investment decision.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "Follow the Construction Progress",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "One of the advantages of buying from a development that is already under construction is that you can see the project progressing rather than relying entirely on plans and renders.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Construction updates can help you understand how the development is taking shape and provide greater visibility into the project.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "At Riverside Azure, construction is underway along Riverside Drive, Nairobi, with the development taking shape within the established Riverside neighbourhood. The project comprises one, two and three-bedroom residences designed for contemporary urban living.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "For prospective buyers, following construction progress can be an important part of understanding the journey from concept to completed residence.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "Why Consider Riverside Azure?",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Located at 25 Riverside Drive, Nairobi, Riverside Azure offers one, two and three-bedroom residences in Riverside, one of Nairobi's established residential and diplomatic neighbourhoods. The development is designed around modern urban living, with amenities including a swimming pool, fully equipped gym, residents' lounge, kids' playroom and convenience store.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "The development also incorporates professional property management, 24-hour security and CCTV surveillance across key common areas.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "For buyers exploring apartments for sale in Riverside Nairobi, the combination of location, residential amenities and contemporary apartment layouts makes it worth considering as part of your property search.",
+  //         },
+  //       ],
+  //     },
+
+  //     {
+  //       heading: "Is Buying Off-Plan Right for You?",
+
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "There is no single answer that applies to every buyer.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "The right property will depend on your objectives, budget, preferred location and investment strategy.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Before committing to an off-plan apartment, take time to research the developer, verify the documentation, understand the specifications, calculate the full cost and make sure the payment plan works for you.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Most importantly, don't buy simply because the render looks impressive.",
+  //         },
+
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Buy because the property, developer, location and numbers make sense for you.",
+  //         },
+  //       ],
+  //     },
+  //   ],
+
+  //   faqs: [
+  //     {
+  //       question: "Is buying an off-plan apartment in Nairobi a good idea?",
+  //       answer:
+  //         "It can be a good option if the developer has a strong track record, the documentation is clear, the location is sound and the payment plan fits your financial position.",
+  //     },
+
+  //     {
+  //       question: "What should I check before buying off-plan in Nairobi?",
+  //       answer:
+  //         "Review the developer's track record, land and development approvals, sale agreement, apartment specifications, payment milestones and the full cost of ownership before signing.",
+  //     },
+
+  //     {
+  //       question: "How do I know if an off-plan property is a good investment?",
+  //       answer:
+  //         "Consider the location, expected rental demand, service charges, developer credibility, and whether the purchase price reflects actual value compared with similar properties in the area.",
+  //     },
+
+  //     {
+  //       question: "What are the main risks of buying off-plan?",
+  //       answer:
+  //         "The biggest risks are construction delays, changes to specifications, developer performance, and a property that does not match the expected market demand or resale potential.",
+  //     },
+
+  //     {
+  //       question: "Should I use a lawyer when buying an off-plan apartment?",
+  //       answer:
+  //         "Yes. An independent property lawyer can review the sale agreement, verify the relevant documents and help you understand your legal exposure before you commit.",
+  //     },
+  //   ],
+
+  //   conclusion: [
+  //     "Buying an off-plan apartment in Nairobi can offer a way into the market with structured payment options, early access to a development and the possibility of future value growth.",
+
+  //     "But the decision should be based on due diligence, realistic numbers and the developer's track record, not just the appeal of the marketing material.",
+
+  //     "If you are considering an apartment in Riverside, Nairobi, understanding the location, specifications, approvals and payment plan can help you decide whether the property is a sound fit for your goals.",
+  //   ],
+  // },
   {
   id: 3,
   slug: "nairobi-real-estate-market-2026-buyers-investors-guide",
@@ -1723,214 +1723,214 @@ const blogPosts = [
       "For buyers exploring premium apartments in Riverside, Riverside Azure offers 1-, 2- and 3-bedroom residences designed around modern urban living on Riverside Drive.",
     ],
   },
-  {
-    id: 5,
-    slug: "off-plan-apartments-riverside-nairobi-payment-plan-guide",
+  // {
+  //   id: 5,
+  //   slug: "off-plan-apartments-riverside-nairobi-payment-plan-guide",
 
-    title:
-      "How Off-Plan Apartment Payment Plans Work in Riverside Nairobi (2026–2028 Guide)",
+  //   title:
+  //     "How Off-Plan Apartment Payment Plans Work in Riverside Nairobi (2026–2028 Guide)",
 
-    excerpt:
-      "A clear guide to off-plan apartments in Riverside Nairobi, including 2026–2028 payment milestones, key buyer checks, investment considerations and homes starting from KSh 7.9M.",
+  //   excerpt:
+  //     "A clear guide to off-plan apartments in Riverside Nairobi, including 2026–2028 payment milestones, key buyer checks, investment considerations and homes starting from KSh 7.9M.",
 
-    category: "Buying Guide",
+  //   category: "Buying Guide",
 
-    date: "November 21, 2026",
+  //   date: "November 21, 2026",
 
-    readTime: "8 min read",
+  //   readTime: "8 min read",
 
-    image: heroImage6,
+  //   image: heroImage6,
 
-    featured: false,
+  //   featured: false,
 
-    seoTitle:
-      "Off-Plan Apartments in Riverside Nairobi: 2026–2028 Payment Plan Guide",
+  //   seoTitle:
+  //     "Off-Plan Apartments in Riverside Nairobi: 2026–2028 Payment Plan Guide",
 
-    seoDescription:
-      "Looking for off-plan apartments in Riverside Nairobi? Learn how flexible 2026–2028 payment plans work, capital appreciation benefits, and pricing starting from KSh 7.9M at Riverside Azure.",
+  //   seoDescription:
+  //     "Looking for off-plan apartments in Riverside Nairobi? Learn how flexible 2026–2028 payment plans work, capital appreciation benefits, and pricing starting from KSh 7.9M at Riverside Azure.",
 
-    sections: [
-      {
-        heading: null,
+  //   sections: [
+  //     {
+  //       heading: null,
 
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "Buying off-plan apartments in Riverside Nairobi has become an increasingly practical way for homeowners, local investors and members of the Kenyan diaspora to enter one of the city’s established residential addresses without paying the full purchase price upfront.",
-          },
-          {
-            type: "paragraph",
-            text:
-              "Located along leafy Riverside Drive, near Westlands, Chiromo and Nairobi’s diplomatic and corporate hubs, Riverside offers a quiet residential setting with convenient access to major parts of the city. If you are considering a purchase ahead of a 2028 handover, it is important to understand how an off-plan payment plan in Nairobi works, what benefits may apply and what to verify before signing.",
-          },
-        ],
-      },
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Buying off-plan apartments in Riverside Nairobi has become an increasingly practical way for homeowners, local investors and members of the Kenyan diaspora to enter one of the city’s established residential addresses without paying the full purchase price upfront.",
+  //         },
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Located along leafy Riverside Drive, near Westlands, Chiromo and Nairobi’s diplomatic and corporate hubs, Riverside offers a quiet residential setting with convenient access to major parts of the city. If you are considering a purchase ahead of a 2028 handover, it is important to understand how an off-plan payment plan in Nairobi works, what benefits may apply and what to verify before signing.",
+  //         },
+  //       ],
+  //     },
 
-      {
-        heading: "What Does Buying Off-Plan Mean in Nairobi?",
+  //     {
+  //       heading: "What Does Buying Off-Plan Mean in Nairobi?",
 
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "Purchasing an apartment off-plan means reserving and buying a unit directly from the developer while the project is still under construction. Instead of paying the full property value on day one or arranging a full mortgage immediately, the buyer secures the current launch price and pays in structured installments linked to agreed construction milestones.",
-          },
-          {
-            type: "paragraph",
-            text:
-              "At Riverside Azure, a residential development at 25 Riverside Drive scheduled for completion in 2028, buying off-plan allows buyers to reserve one-, two- or three-bedroom residences starting from KSh 7.9 million, subject to unit availability and current sales terms.",
-          },
-        ],
-      },
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Purchasing an apartment off-plan means reserving and buying a unit directly from the developer while the project is still under construction. Instead of paying the full property value on day one or arranging a full mortgage immediately, the buyer secures the current launch price and pays in structured installments linked to agreed construction milestones.",
+  //         },
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "At Riverside Azure, a residential development at 25 Riverside Drive scheduled for completion in 2028, buying off-plan allows buyers to reserve one-, two- or three-bedroom residences starting from KSh 7.9 million, subject to unit availability and current sales terms.",
+  //         },
+  //       ],
+  //     },
 
-      {
-        heading: "Typical Structure of an Off-Plan Payment Plan in Nairobi",
+  //     {
+  //       heading: "Typical Structure of an Off-Plan Payment Plan in Nairobi",
 
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "Exact terms vary by unit size and buyer preference, but a reputable off-plan payment plan in Nairobi is usually based on transparent, milestone-linked stages:",
-          },
-          {
-            type: "numbered-list",
-            items: [
-              "Reservation and booking fee: Select your preferred floor, unit layout and orientation, then pay the initial booking deposit that takes the unit off the market.",
-              "Sale agreement deposit: After your legal representative reviews the offer letter and sale agreement, complete the initial deposit within the agreed window, commonly 14 to 30 days.",
-              "Staggered construction installments: Pay the remaining balance across the construction timeline from 2026 to 2028, with payments aligned to verifiable stages such as foundation works, structural progress, internal finishes and external work.",
-              "Final handover balance: Pay the outstanding balance upon practical completion and handover of the keys in 2028, subject to the contractual terms.",
-            ],
-          },
-          {
-            type: "paragraph",
-            text:
-              "Always request a customized payment schedule from the developer’s sales team. Quarterly or semi-annual arrangements may be available for salaried buyers and diaspora investors, depending on the unit and current developer terms.",
-          },
-        ],
-      },
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Exact terms vary by unit size and buyer preference, but a reputable off-plan payment plan in Nairobi is usually based on transparent, milestone-linked stages:",
+  //         },
+  //         {
+  //           type: "numbered-list",
+  //           items: [
+  //             "Reservation and booking fee: Select your preferred floor, unit layout and orientation, then pay the initial booking deposit that takes the unit off the market.",
+  //             "Sale agreement deposit: After your legal representative reviews the offer letter and sale agreement, complete the initial deposit within the agreed window, commonly 14 to 30 days.",
+  //             "Staggered construction installments: Pay the remaining balance across the construction timeline from 2026 to 2028, with payments aligned to verifiable stages such as foundation works, structural progress, internal finishes and external work.",
+  //             "Final handover balance: Pay the outstanding balance upon practical completion and handover of the keys in 2028, subject to the contractual terms.",
+  //           ],
+  //         },
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Always request a customized payment schedule from the developer’s sales team. Quarterly or semi-annual arrangements may be available for salaried buyers and diaspora investors, depending on the unit and current developer terms.",
+  //         },
+  //       ],
+  //     },
 
-      {
-        heading: "Potential Benefits of Buying Off-Plan in Riverside Drive",
+  //     {
+  //       heading: "Potential Benefits of Buying Off-Plan in Riverside Drive",
 
-        blocks: [
-          {
-            type: "subheading",
-            text: "Potential Capital Appreciation Before Handover",
-          },
-          {
-            type: "paragraph",
-            text:
-              "Off-plan pricing may be lower than completed property values at the time of purchase. As construction progresses and market conditions change, a property can appreciate before handover. However, appreciation is not guaranteed and should be assessed using comparable projects, the purchase price and realistic resale assumptions.",
-          },
-          {
-            type: "subheading",
-            text: "A Payment Schedule Spread Across Construction",
-          },
-          {
-            type: "paragraph",
-            text:
-              "A structured developer payment plan may allow buyers to spread payments across the construction period rather than committing the full purchase price immediately. This differs from mortgage financing and may avoid commercial interest charges, although buyer obligations and contractual terms should still be reviewed carefully.",
-          },
-          {
-            type: "subheading",
-            text: "First Choice of Views and Layouts",
-          },
-          {
-            type: "paragraph",
-            text:
-              "Early buyers often have more choice when selecting upper-floor units, corner layouts, preferred orientations and views over Riverside’s greenery. Availability becomes more limited as a development sells and construction advances.",
-          },
-          {
-            type: "subheading",
-            text: "Corporate and Expatriate Rental Demand",
-          },
-          {
-            type: "paragraph",
-            text:
-              "Riverside is close to embassies, international organizations, United Nations offices and multinational headquarters. Apartments for sale in Riverside Nairobi may appeal to corporate tenants and expatriate residents, although actual rental income depends on unit quality, asking rent, demand, vacancy periods and professional management.",
-          },
-        ],
-      },
+  //       blocks: [
+  //         {
+  //           type: "subheading",
+  //           text: "Potential Capital Appreciation Before Handover",
+  //         },
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Off-plan pricing may be lower than completed property values at the time of purchase. As construction progresses and market conditions change, a property can appreciate before handover. However, appreciation is not guaranteed and should be assessed using comparable projects, the purchase price and realistic resale assumptions.",
+  //         },
+  //         {
+  //           type: "subheading",
+  //           text: "A Payment Schedule Spread Across Construction",
+  //         },
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "A structured developer payment plan may allow buyers to spread payments across the construction period rather than committing the full purchase price immediately. This differs from mortgage financing and may avoid commercial interest charges, although buyer obligations and contractual terms should still be reviewed carefully.",
+  //         },
+  //         {
+  //           type: "subheading",
+  //           text: "First Choice of Views and Layouts",
+  //         },
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Early buyers often have more choice when selecting upper-floor units, corner layouts, preferred orientations and views over Riverside’s greenery. Availability becomes more limited as a development sells and construction advances.",
+  //         },
+  //         {
+  //           type: "subheading",
+  //           text: "Corporate and Expatriate Rental Demand",
+  //         },
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Riverside is close to embassies, international organizations, United Nations offices and multinational headquarters. Apartments for sale in Riverside Nairobi may appeal to corporate tenants and expatriate residents, although actual rental income depends on unit quality, asking rent, demand, vacancy periods and professional management.",
+  //         },
+  //       ],
+  //     },
 
-      {
-        heading: "Checklist Before You Buy Off-Plan in Kenya",
+  //     {
+  //       heading: "Checklist Before You Buy Off-Plan in Kenya",
 
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "To buy an off-plan apartment in Kenya with greater confidence, verify the following before committing:",
-          },
-          {
-            type: "list",
-            items: [
-              "Developer track record and site progress: Visit 25 Riverside Drive where possible or request documented construction updates and live project information.",
-              "Clear title and approvals: Confirm the relevant ownership documents and valid Nairobi City County and NEMA approvals before signing.",
-              "Transparent sale agreement: Ask an independent Kenyan property advocate to review the offer letter, sale agreement, completion timeline, payment obligations and defect liability period.",
-              "Construction and handover terms: Understand what happens if work is delayed, specifications change or practical completion takes longer than expected.",
-              "Amenities and operating costs: Review the swimming pool, gym, security, backup power, water systems, lifts and common areas, together with anticipated service charges and management arrangements.",
-              "Full purchase cost: Consider the deposit, installment schedule, legal fees, taxes, registration costs, parking, furnishing and service charges where applicable.",
-            ],
-          },
-        ],
-      },
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "To buy an off-plan apartment in Kenya with greater confidence, verify the following before committing:",
+  //         },
+  //         {
+  //           type: "list",
+  //           items: [
+  //             "Developer track record and site progress: Visit 25 Riverside Drive where possible or request documented construction updates and live project information.",
+  //             "Clear title and approvals: Confirm the relevant ownership documents and valid Nairobi City County and NEMA approvals before signing.",
+  //             "Transparent sale agreement: Ask an independent Kenyan property advocate to review the offer letter, sale agreement, completion timeline, payment obligations and defect liability period.",
+  //             "Construction and handover terms: Understand what happens if work is delayed, specifications change or practical completion takes longer than expected.",
+  //             "Amenities and operating costs: Review the swimming pool, gym, security, backup power, water systems, lifts and common areas, together with anticipated service charges and management arrangements.",
+  //             "Full purchase cost: Consider the deposit, installment schedule, legal fees, taxes, registration costs, parking, furnishing and service charges where applicable.",
+  //           ],
+  //         },
+  //       ],
+  //     },
 
-      {
-        heading: "Explore Off-Plan Residences at 25 Riverside Drive",
+  //     {
+  //       heading: "Explore Off-Plan Residences at 25 Riverside Drive",
 
-        blocks: [
-          {
-            type: "paragraph",
-            text:
-              "Buyers looking for apartments completing in 2028 in Nairobi can explore the one-, two- and three-bedroom residences at Riverside Azure. Review current floor plans, stated floor areas, unit specifications, availability and payment terms directly with the sales team before making a decision.",
-          },
-          {
-            type: "list",
-            items: [
-              "View available layouts and starting prices: Riverside Azure offers 1-, 2- and 3-bedroom units starting from KSh 7.9 million, subject to availability and the latest sales terms.",
-              "Review property investment considerations: Compare purchase costs, realistic rental assumptions, service charges and holding periods using the Riverside Azure investment information.",
-              "Request a custom payment schedule: Contact the Riverside Azure sales team to discuss a payment arrangement, book a private site visit or arrange a virtual consultation.",
-            ],
-          },
-        ],
-      },
-    ],
+  //       blocks: [
+  //         {
+  //           type: "paragraph",
+  //           text:
+  //             "Buyers looking for apartments completing in 2028 in Nairobi can explore the one-, two- and three-bedroom residences at Riverside Azure. Review current floor plans, stated floor areas, unit specifications, availability and payment terms directly with the sales team before making a decision.",
+  //         },
+  //         {
+  //           type: "list",
+  //           items: [
+  //             "View available layouts and starting prices: Riverside Azure offers 1-, 2- and 3-bedroom units starting from KSh 7.9 million, subject to availability and the latest sales terms.",
+  //             "Review property investment considerations: Compare purchase costs, realistic rental assumptions, service charges and holding periods using the Riverside Azure investment information.",
+  //             "Request a custom payment schedule: Contact the Riverside Azure sales team to discuss a payment arrangement, book a private site visit or arrange a virtual consultation.",
+  //           ],
+  //         },
+  //       ],
+  //     },
+  //   ],
 
-    faqs: [
-      {
-        question: "How does an off-plan apartment payment plan in Nairobi work?",
-        answer:
-          "The buyer reserves a unit, signs the agreed sale documents and pays the balance in stages linked to a booking fee, initial deposit and construction milestones. The final balance is normally due at completion and handover, subject to the sale agreement.",
-      },
-      {
-        question: "Can I buy off-plan apartments in Riverside Nairobi before 2028?",
-        answer:
-          "Buyers may be able to reserve selected units before completion, depending on current availability and the developer’s sales terms. Confirm the latest inventory and payment schedule directly with Riverside Azure.",
-      },
-      {
-        question: "How much deposit is normally required to buy off-plan?",
-        answer:
-          "Requirements vary by development and unit, and may commonly range from a booking fee followed by a 20% to 30% sale agreement deposit. Always obtain the exact schedule in writing.",
-      },
-      {
-        question: "Are apartments completing in 2028 in Nairobi good investments?",
-        answer:
-          "They may suit buyers seeking a construction-period payment plan or long-term ownership, but returns are not guaranteed. Compare the purchase price, location, likely rental demand, operating costs and resale market before deciding.",
-      },
-      {
-        question: "What should an independent lawyer check before I buy off-plan?",
-        answer:
-          "A property advocate should review ownership documents, approval status, the sale agreement, payment conditions, completion provisions, refund or termination terms and the buyer’s contractual rights.",
-      },
-    ],
+  //   faqs: [
+  //     {
+  //       question: "How does an off-plan apartment payment plan in Nairobi work?",
+  //       answer:
+  //         "The buyer reserves a unit, signs the agreed sale documents and pays the balance in stages linked to a booking fee, initial deposit and construction milestones. The final balance is normally due at completion and handover, subject to the sale agreement.",
+  //     },
+  //     {
+  //       question: "Can I buy off-plan apartments in Riverside Nairobi before 2028?",
+  //       answer:
+  //         "Buyers may be able to reserve selected units before completion, depending on current availability and the developer’s sales terms. Confirm the latest inventory and payment schedule directly with Riverside Azure.",
+  //     },
+  //     {
+  //       question: "How much deposit is normally required to buy off-plan?",
+  //       answer:
+  //         "Requirements vary by development and unit, and may commonly range from a booking fee followed by a 20% to 30% sale agreement deposit. Always obtain the exact schedule in writing.",
+  //     },
+  //     {
+  //       question: "Are apartments completing in 2028 in Nairobi good investments?",
+  //       answer:
+  //         "They may suit buyers seeking a construction-period payment plan or long-term ownership, but returns are not guaranteed. Compare the purchase price, location, likely rental demand, operating costs and resale market before deciding.",
+  //     },
+  //     {
+  //       question: "What should an independent lawyer check before I buy off-plan?",
+  //       answer:
+  //         "A property advocate should review ownership documents, approval status, the sale agreement, payment conditions, completion provisions, refund or termination terms and the buyer’s contractual rights.",
+  //     },
+  //   ],
 
-    conclusion: [
-      "An off-plan apartment payment plan can make it easier to enter the Riverside property market by spreading payments across a defined construction period.",
-      "The payment structure should always be assessed alongside the developer’s track record, title and approvals, sale agreement, service charges and realistic investment assumptions.",
-      "For buyers considering Riverside Azure, the next step is to confirm current availability, unit pricing and a tailored payment schedule before arranging a site visit or virtual consultation.",
-    ],
-  },
+  //   conclusion: [
+  //     "An off-plan apartment payment plan can make it easier to enter the Riverside property market by spreading payments across a defined construction period.",
+  //     "The payment structure should always be assessed alongside the developer’s track record, title and approvals, sale agreement, service charges and realistic investment assumptions.",
+  //     "For buyers considering Riverside Azure, the next step is to confirm current availability, unit pricing and a tailored payment schedule before arranging a site visit or virtual consultation.",
+  //   ],
+  // },
 ];
 
 export default blogPosts;
