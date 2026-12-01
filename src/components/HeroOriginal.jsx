@@ -192,6 +192,7 @@ export default function Hero({ onCtaClick }) {
           --hero-gold-light: #b29650;
           --hero-font: var(--font-display, "Playfair Display", "Montserrat", serif);
 
+          
           position: relative;
           width: 100%;
           height: 100svh;
