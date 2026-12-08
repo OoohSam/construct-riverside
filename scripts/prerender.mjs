@@ -231,6 +231,18 @@ const routes = [
     image: `${SITE_URL}/og-image.webp`,
     robots: 'noindex,follow',
   },
+  {
+    path: '/blog/why-riverside-drive-resists-nairobi-apartment-oversupply',
+    title: 'Why Riverside Drive Resists Apartment Oversupply in Nairobi | Riverside Azure',
+    description:
+      'Learn why Riverside Drive’s limited plot inventory, road access and infrastructure differ from oversupplied Nairobi apartment areas, and what buyers should verify before buying off-plan.',
+    canonical: `${SITE_URL}/blog/why-riverside-drive-resists-nairobi-apartment-oversupply`,
+    ogTitle: 'Why Riverside Drive Resists Apartment Oversupply in Nairobi | Riverside Azure',
+    ogDescription:
+      'Explore Riverside Drive density constraints, infrastructure checks and practical off-plan buying criteria at 25 Riverside Drive.',
+    image: `${SITE_URL}/og-image.webp`,
+    robots: 'index,follow',
+  },
 ];
 
 function escapeHtml(value) {
