@@ -1,175 +1,62 @@
-import React, { useEffect, useMemo, useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import React, { useEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import Footer from "../components/Footer";
 import "../styles/landing.css";
 
-const BROCHURE_URL = "/riverside-azure-brochure-and-pricelist.pdf";
+const ZOHO_FORM_URL =
+  "https://forms.zohopublic.com/jncbrotherscompanylimited1/form/Requestpricingavailability/formperma/GhBfQRryle4S7GYs62PGyYdzMSZ3n15bTKwip2LC624";
+const ZOHO_FORM_ORIGIN = new URL(ZOHO_FORM_URL).origin;
+const ZOHO_FORM_ID = ZOHO_FORM_URL.split("/").pop();
 
-const initialForm = {
-  name: "",
-  email: "",
-  countryCode: "+254",
-  phone: "",
-  interest: "",
-  budget: "",
-  decisionMaker: "",
-  timeline: "",
-  message: "",
-  website: "",
-};
-
-const LandingPage = () => {
-  const navigate = useNavigate();
-
-  const [form, setForm] = useState(initialForm);
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submitError, setSubmitError] = useState("");
-
-  /*
-   * Capture campaign information from the URL.
-   *
-   * Example:
-   * /riverside?utm_source=google&utm_campaign=riverside_launch
-   */
-  const campaignData = useMemo(() => {
-    const params = new URLSearchParams(window.location.search);
-
-    return {
-      utm_source: params.get("utm_source") || "",
-      utm_medium: params.get("utm_medium") || "",
-      utm_campaign: params.get("utm_campaign") || "",
-      utm_content: params.get("utm_content") || "",
-      utm_term: params.get("utm_term") || "",
-      gclid: params.get("gclid") || "",
-      fbclid: params.get("fbclid") || "",
-    };
-  }, []);
+function ZohoEnquiryForm() {
+  const iframeRef = useRef(null);
 
   useEffect(() => {
-    window.scrollTo(0, 0);
+    const iframe = iframeRef.current;
+    const formUrl = new URL(ZOHO_FORM_URL);
+    formUrl.searchParams.set("zf_rszfm", "1");
 
-    // Facebook Pixel page view for the landing page.
-    if (window.fbq) {
-      window.fbq("track", "PageView");
+    // Pass the landing page and standard campaign parameters to Zoho.
+    const referrer = new URL(window.location.pathname, window.location.origin);
+    const query = new URLSearchParams(window.location.search);
+    for (const key of ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "fbclid"]) {
+      const value = query.get(key);
+      if (value) referrer.searchParams.set(key, value);
     }
-  }, []);
+    formUrl.searchParams.set("referrername", referrer.href.length <= 1800
+      ? referrer.href
+      : window.location.origin + window.location.pathname);
 
-  const handleChange = (event) => {
-    const { name, value } = event.target;
+    const resize = (event) => {
+      if (event.origin !== ZOHO_FORM_ORIGIN || event.source !== iframe.contentWindow) return;
+      if (typeof event.data !== "string") return;
 
-    setForm((previous) => ({
-      ...previous,
-      [name]: value,
-    }));
+      const [formId, height, scroll, extra] = event.data.split("|");
+      if (extra !== undefined || formId !== ZOHO_FORM_ID || !/^\d+$/.test(height ?? "")) return;
 
-    if (submitError) {
-      setSubmitError("");
-    }
-  };
-
-  const handleSubmit = async (event) => {
-    event.preventDefault();
-
-    if (isSubmitting) return;
-
-    setSubmitError("");
-
-    /*
-     * Honeypot:
-     * Real visitors never see this field.
-     * If a bot fills it, we quietly reject the submission.
-     */
-    if (form.website.trim()) {
-      return;
-    }
-
-    setIsSubmitting(true);
-
-    const payload = {
-      name: form.name.trim(),
-      email: form.email.trim(),
-      countryCode: form.countryCode,
-      phone: form.phone.trim(),
-      interest: form.interest,
-      budget: form.budget,
-      decisionMaker: form.decisionMaker,
-      timeline: form.timeline,
-      message: form.message.trim(),
-
-      ...campaignData,
-
-      landingPage: "/riverside",
-      submittedAt: new Date().toISOString(),
+      const pixels = Number(height);
+      if (pixels < 1 || pixels > 10000) return;
+      iframe.style.height = `${pixels + 15}px`;
+      if (scroll !== undefined) iframe.scrollIntoView({ block: "start" });
     };
 
-    try {
-      /*
-       * IMPORTANT:
-       * The brochure is NOT triggered here until the server
-       * confirms that the lead has been successfully saved.
-       */
-      const response = await fetch("/api/leads", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(payload),
-      });
+    window.addEventListener("message", resize);
+    if (iframe.src !== formUrl.href) iframe.src = formUrl.href;
+    return () => window.removeEventListener("message", resize);
+  }, []);
 
-      const result = await response.json().catch(() => ({}));
+  return (
+    <iframe
+      ref={iframeRef}
+      title="Request pricing and availability"
+      width="100%"
+      height={1059}
+      style={{ display: "block", width: "100%", border: 0, scrollMarginTop: 16 }}
+    />
+  );
+}
 
-      if (!response.ok || !result.success) {
-        throw new Error(
-          result.message || "We couldn't submit your enquiry."
-        );
-      }
-
-      /*
-       * Conversion tracking happens only after the lead
-       * has been successfully accepted by the backend.
-       */
-      if (window.fbq) {
-        window.fbq("track", "Lead", {
-          content_name: "Riverside Azure Landing Page",
-        });
-      }
-
-      if (window.gtag) {
-        window.gtag("event", "generate_lead", {
-          event_category: "lead",
-          event_label: "Riverside Azure Landing Page",
-        });
-      }
-
-      /*
-       * Trigger brochure download only after successful
-       * lead submission.
-       */
-      const brochureLink = document.createElement("a");
-      brochureLink.href = BROCHURE_URL;
-      brochureLink.download = "Riverside-Azure-Brochure.pdf";
-      brochureLink.style.display = "none";
-
-      document.body.appendChild(brochureLink);
-      brochureLink.click();
-      document.body.removeChild(brochureLink);
-
-      /*
-       * Finally move the visitor to the thank-you page.
-       */
-      navigate("/riverside/thank-you");
-    } catch (error) {
-      console.error("Lead submission error:", error);
-
-      setSubmitError(
-        error.message ||
-          "Something went wrong while submitting your enquiry. Please try again."
-      );
-
-      setIsSubmitting(false);
-    }
-  };
-
+const LandingPage = () => {
   return (
     <div className="landing-page">
       {/* =========================================================
@@ -210,303 +97,8 @@ const LandingPage = () => {
             </div>
           </section>
 
-          <section id="lead-form" className="ra-first-enquiry" aria-labelledby="ra-first-enquiry-title">
-            <h2 id="ra-first-enquiry-title">Request pricing &amp; availability</h2>
-            <p className="ra-first-intro">Tell us what you’re looking for and our team will get in touch.</p>
-            <form
-              className="landing-form"
-              onSubmit={handleSubmit}
-            >
-              {/* Honeypot */}
-              <div
-                className="landing-honeypot"
-                aria-hidden="true"
-              >
-                <label htmlFor="website">
-                  Website
-                </label>
-
-                <input
-                  id="website"
-                  name="website"
-                  type="text"
-                  value={form.website}
-                  onChange={handleChange}
-                  tabIndex="-1"
-                  autoComplete="off"
-                />
-              </div>
-
-              <div className="landing-form-group">
-                <label htmlFor="name">
-                  NAME
-                </label>
-
-                <input
-                  id="name"
-                  name="name"
-                  type="text"
-                  placeholder="Your name"
-                  value={form.name}
-                  onChange={handleChange}
-                  required
-                  autoComplete="name"
-                />
-              </div>
-
-              <div className="landing-form-group">
-                <label htmlFor="email">
-                  EMAIL
-                </label>
-
-                <input
-                  id="email"
-                  name="email"
-                  type="email"
-                  placeholder="Your email address"
-                  value={form.email}
-                  onChange={handleChange}
-                  required
-                  autoComplete="email"
-                />
-              </div>
-
-              <div className="landing-phone-row">
-                <div className="landing-form-group landing-code">
-                  <label htmlFor="countryCode">
-                    CODE
-                  </label>
-
-                  <select
-                    id="countryCode"
-                    name="countryCode"
-                    value={form.countryCode}
-                    onChange={handleChange}
-                  >
-                    <option value="+254">
-                      +254
-                    </option>
-
-                    <option value="+255">
-                      +255
-                    </option>
-
-                    <option value="+256">
-                      +256
-                    </option>
-
-                    <option value="+27">
-                      +27
-                    </option>
-
-                    <option value="+1">
-                      +1
-                    </option>
-
-                    <option value="+44">
-                      +44
-                    </option>
-
-                    <option value="+971">
-                      +971
-                    </option>
-                  </select>
-                </div>
-
-                <div className="landing-form-group landing-phone">
-                  <label htmlFor="phone">
-                    PHONE
-                  </label>
-
-                  <input
-                    id="phone"
-                    name="phone"
-                    type="tel"
-                    placeholder="Phone number"
-                    value={form.phone}
-                    onChange={handleChange}
-                    required
-                    autoComplete="tel"
-                  />
-                </div>
-              </div>
-
-              <div className="landing-form-group">
-                <label htmlFor="interest">
-                  WHAT ARE YOU INTERESTED IN?
-                </label>
-
-                <select
-                  id="interest"
-                  name="interest"
-                  value={form.interest}
-                  onChange={handleChange}
-                  required
-                >
-                  <option value="">
-                    Select residence type
-                  </option>
-
-                  <option value="1 Bedroom">
-                    1 Bedroom
-                  </option>
-
-                  <option value="2 Bedroom">
-                    2 Bedroom
-                  </option>
-
-                  <option value="3 Bedroom">
-                    3 Bedroom
-                  </option>
-
-                  <option value="Not Sure">
-                    Not Sure Yet
-                  </option>
-                </select>
-              </div>
-
-              <div className="landing-form-group">
-                <label htmlFor="budget">
-                  WHAT IS YOUR BUDGET?
-                </label>
-
-                <select
-                  id="budget"
-                  name="budget"
-                  value={form.budget}
-                  onChange={handleChange}
-                >
-                  <option value="">
-                    Select your budget
-                  </option>
-
-                  <option value="Below KES 10M">
-                    Below KES 10M
-                  </option>
-
-                  <option value="KES 10M – 15M">
-                    KES 10M – 15M
-                  </option>
-
-                  <option value="KES 15M – 20M">
-                    KES 15M – 20M
-                  </option>
-
-                  <option value="KES 20M+">
-                    KES 20M+
-                  </option>
-
-                  <option value="Prefer not to say">
-                    Prefer not to say
-                  </option>
-                </select>
-              </div>
-
-              <div className="landing-form-group">
-                <label htmlFor="decisionMaker">
-                  ARE YOU THE DECISION MAKER?
-                </label>
-
-                <select
-                  id="decisionMaker"
-                  name="decisionMaker"
-                  value={form.decisionMaker}
-                  onChange={handleChange}
-                >
-                  <option value="">
-                    Please select
-                  </option>
-
-                  <option value="Yes">
-                    Yes
-                  </option>
-
-                  <option value="No">
-                    No
-                  </option>
-
-                  <option value="Joint Decision">
-                    Joint Decision
-                  </option>
-                </select>
-              </div>
-
-              <div className="landing-form-group">
-                <label htmlFor="timeline">
-                  HOW SOON WOULD YOU LIKE TO PURCHASE?
-                </label>
-
-                <select
-                  id="timeline"
-                  name="timeline"
-                  value={form.timeline}
-                  onChange={handleChange}
-                >
-                  <option value="">
-                    Select timeframe
-                  </option>
-
-                  <option value="Immediately">
-                    Immediately
-                  </option>
-
-                  <option value="1–3 Months">
-                    1–3 Months
-                  </option>
-
-                  <option value="3–6 Months">
-                    3–6 Months
-                  </option>
-
-                  <option value="6–12 Months">
-                    6–12 Months
-                  </option>
-
-                  <option value="Just Exploring">
-                    Just Exploring
-                  </option>
-                </select>
-              </div>
-
-              <div className="landing-form-group">
-                <label htmlFor="message">
-                  MESSAGE
-                </label>
-
-                <textarea
-                  id="message"
-                  name="message"
-                  placeholder="Tell us anything else you'd like us to know."
-                  value={form.message}
-                  onChange={handleChange}
-                  rows="4"
-                />
-              </div>
-
-              {submitError && (
-                <div
-                  className="landing-form-error"
-                  role="alert"
-                >
-                  {submitError}
-                </div>
-              )}
-
-              <button
-                type="submit"
-                className="landing-submit-button"
-                disabled={isSubmitting}
-              >
-                {isSubmitting
-                  ? "SUBMITTING..."
-                  : "SUBMIT"}
-              </button>
-
-              <p className="landing-form-privacy">
-                By submitting your details, you agree to be
-                contacted by the Riverside Azure property team.
-              </p>
-            </form>
+          <section id="lead-form" className="ra-first-enquiry" aria-label="Request pricing and availability">
+            <ZohoEnquiryForm />
           </section>
           {/* =========================================================
               INTRODUCTION
