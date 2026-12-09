@@ -73,12 +73,7 @@ const LandingPage = () => {
             <span className="landing-logo-sub">AZURE</span>
           </Link>
 
-          <a
-            href="#lead-form"
-            className="landing-header-link"
-          >
-            ENQUIRE
-          </a>
+     
         </div>
       </header>
 
