@@ -73,7 +73,7 @@ const LandingPage = () => {
             <span className="landing-logo-sub">AZURE</span>
           </Link>
 
-     
+ 
         </div>
       </header>
 
@@ -95,9 +95,108 @@ const LandingPage = () => {
           <section id="lead-form" className="ra-first-enquiry" aria-label="Request pricing and availability">
             <ZohoEnquiryForm />
           </section>
+        </div>
 
-          <section id="location" className="landing-location landing-intro ra-details" aria-labelledby="landing-location-title">
-            <div className="landing-container landing-two-column">
+        <div className="ra-details">
+          <section className="landing-residences landing-section">
+            <div className="landing-container">
+              <div className="landing-section-heading">
+                <div>
+                  <p className="landing-eyebrow landing-eyebrow-dark">
+                    THE RESIDENCES
+                  </p>
+
+                  <h2>
+                    A residence
+                    <br />
+                    <em>for every ambition.</em>
+                  </h2>
+                </div>
+
+                <p>
+                  Choose a home that fits your lifestyle today while
+                  retaining strong long-term appeal.
+                </p>
+              </div>
+
+              <div className="landing-residence-grid">
+                <article className="landing-residence-card">
+                  <div className="landing-residence-image">
+                    <img
+                      src="/assets/landing/unit-1.webp"
+                      alt="Riverside Azure one bedroom residence"
+                    />
+                  </div>
+
+                  <div className="landing-residence-content">
+                    <span>01</span>
+
+                    <h3>1 BEDROOM</h3>
+
+                    <p>
+                      An intelligently designed residence for
+                      contemporary city living.
+                    </p>
+
+                    <a href="#lead-form">
+                      REQUEST PRICING <span>→</span>
+                    </a>
+                  </div>
+                </article>
+
+                <article className="landing-residence-card">
+                  <div className="landing-residence-image">
+                    <img
+                      src="/assets/landing/unit-2.webp"
+                      alt="Riverside Azure two bedroom residence"
+                    />
+                  </div>
+
+                  <div className="landing-residence-content">
+                    <span>02</span>
+
+                    <h3>2 BEDROOM</h3>
+
+                    <p>
+                      Generous proportions created for comfortable
+                      everyday living and entertaining.
+                    </p>
+
+                    <a href="#lead-form">
+                      REQUEST PRICING <span>→</span>
+                    </a>
+                  </div>
+                </article>
+
+                <article className="landing-residence-card">
+                  <div className="landing-residence-image">
+                    <img
+                      src="/assets/landing/unit-3.webp"
+                      alt="Riverside Azure three bedroom residence"
+                    />
+                  </div>
+
+                  <div className="landing-residence-content">
+                    <span>03</span>
+
+                    <h3>3 BEDROOM</h3>
+
+                    <p>
+                      A larger private residence designed for
+                      elevated family living.
+                    </p>
+
+                    <a href="#lead-form">
+                      REQUEST PRICING <span>→</span>
+                    </a>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <section id="location" className="landing-location" aria-labelledby="landing-location-title">
+            <div className="landing-container">
               <div className="landing-location-heading">
                 <div>
                   <p className="landing-eyebrow landing-eyebrow-dark">
