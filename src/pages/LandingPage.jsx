@@ -17,15 +17,33 @@ function ZohoEnquiryForm() {
     formUrl.searchParams.set("zf_rszfm", "1");
 
     // Pass the landing page and standard campaign parameters to Zoho.
-    const referrer = new URL(window.location.pathname, window.location.origin);
-    const query = new URLSearchParams(window.location.search);
-    for (const key of ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "fbclid"]) {
-      const value = query.get(key);
-      if (value) referrer.searchParams.set(key, value);
-    }
-    formUrl.searchParams.set("referrername", referrer.href.length <= 1800
-      ? referrer.href
-      : window.location.origin + window.location.pathname);
+
+const landingUrl = new URL(window.location.href);
+landingUrl.hash = "";
+
+const campaignKeys = [
+  "utm_source",
+  "utm_medium",
+  "utm_campaign",
+  "utm_content",
+  "utm_term",
+  "gclid",
+  "fbclid",
+];
+
+for (const key of campaignKeys) {
+  const value = landingUrl.searchParams.get(key);
+  if (value) {
+    formUrl.searchParams.set(key, value);
+  }
+}
+
+const referrerName =
+  landingUrl.href.length <= 1800
+    ? landingUrl.href
+    : `${landingUrl.origin}${landingUrl.pathname}`;
+
+formUrl.searchParams.set("referrername", referrerName);
 
     const resize = (event) => {
       if (event.origin !== ZOHO_FORM_ORIGIN || event.source !== iframe.contentWindow) return;
