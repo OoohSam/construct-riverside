@@ -16,34 +16,18 @@ function ZohoEnquiryForm() {
     const formUrl = new URL(ZOHO_FORM_URL);
     formUrl.searchParams.set("zf_rszfm", "1");
 
-    // Pass the landing page and standard campaign parameters to Zoho.
-
-const landingUrl = new URL(window.location.href);
-landingUrl.hash = "";
-
-const campaignKeys = [
-  "utm_source",
-  "utm_medium",
-  "utm_campaign",
-  "utm_content",
-  "utm_term",
-  "gclid",
-  "fbclid",
-];
-
-for (const key of campaignKeys) {
-  const value = landingUrl.searchParams.get(key);
-  if (value) {
-    formUrl.searchParams.set(key, value);
-  }
-}
-
-const referrerName =
-  landingUrl.href.length <= 1800
-    ? landingUrl.href
-    : `${landingUrl.origin}${landingUrl.pathname}`;
-
-formUrl.searchParams.set("referrername", referrerName);
+    const pageUrl = new URL(window.location.href);
+    const referrer = new URL(pageUrl.pathname, pageUrl.origin);
+    for (const key of ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "fbclid"]) {
+      const value = pageUrl.searchParams.get(key);
+      if (value) {
+        formUrl.searchParams.set(key, value);
+        referrer.searchParams.set(key, value);
+      }
+    }
+    formUrl.searchParams.set("referrername", referrer.href.length <= 1800
+      ? referrer.href
+      : referrer.origin + referrer.pathname);
 
     const resize = (event) => {
       if (event.origin !== ZOHO_FORM_ORIGIN || event.source !== iframe.contentWindow) return;
@@ -74,186 +58,91 @@ formUrl.searchParams.set("referrername", referrerName);
   );
 }
 
-const LandingPage = () => {
+const residences = [
+  { bedrooms: "1 bedroom", image: "unit-1.webp", description: "A well-planned home for everyday city living." },
+  { bedrooms: "2 bedrooms", image: "unit-2.webp", description: "More room to work from home, entertain or welcome guests." },
+  { bedrooms: "3 bedrooms", image: "unit-3.webp", description: "Generous living space with room for the whole family." },
+];
+
+export default function LandingPage() {
   return (
-    <div className="landing-page">
-      {/* =========================================================
-          MINIMAL LANDING HEADER
-      ========================================================= */}
-      <header className="landing-header">
-        <div className="landing-header-inner">
-          <Link
-            to="/riverside"
-            className="landing-logo"
-            aria-label="Riverside Azure"
-          >
-            <span className="landing-logo-main">RIVERSIDE</span>
-            <span className="landing-logo-sub">AZURE</span>
+    <div className="riverside-sales">
+      <div className="rs-hero">
+        <img className="rs-hero-image" src="/assets/landing/hero.webp" alt="" fetchPriority="high" />
+        <header className="rs-shell rs-header">
+          <Link className="rs-logo" to="/riverside">
+            <img
+              src="/models/Riverside-azure-Gold-Logo.png"
+              alt="Riverside Azure"
+              style={{ display: "block", width: "clamp(100px, 14vw, 168px)", height: "auto", maxHeight: 56, objectFit: "contain" }}
+            />
           </Link>
-
- 
-        </div>
-      </header>
-
-      {/* =========================================================
-          HERO
-      ========================================================= */}
-      <div>
-        <div className="ra-first-view">
-          <section className="ra-first-hero" aria-labelledby="ra-first-title">
-            <img src="/assets/landing/hero.webp" alt="Riverside Azure residences" fetchPriority="high" />
-            <div className="ra-first-copy">
-              <p>Riverside Drive · Nairobi</p>
-              <h1 id="ra-first-title">Live in <span>Riverside.</span></h1>
-              <p>Contemporary 1, 2 and 3-bedroom residences on Riverside Drive, Nairobi.</p>
-              <a className="ra-first-cta" href="#lead-form">View pricing &amp; availability <span aria-hidden="true">→</span></a>
-            </div>
-          </section>
-
-          <section id="lead-form" className="ra-first-enquiry" aria-label="Request pricing and availability">
-            <ZohoEnquiryForm />
-          </section>
-        </div>
-
-        <div className="ra-details">
-          <section className="landing-residences landing-section">
-            <div className="landing-container">
-              <div className="landing-section-heading">
-                <div>
-                  <p className="landing-eyebrow landing-eyebrow-dark">
-                    THE RESIDENCES
-                  </p>
-
-                  <h2>
-                    A residence
-                    <br />
-                    <em>for every ambition.</em>
-                  </h2>
-                </div>
-
-                <p>
-                  Choose a home that fits your lifestyle today while
-                  retaining strong long-term appeal.
-                </p>
-              </div>
-
-              <div className="landing-residence-grid">
-                <article className="landing-residence-card">
-                  <div className="landing-residence-image">
-                    <img
-                      src="/assets/landing/unit-1.webp"
-                      alt="Riverside Azure one bedroom residence"
-                    />
-                  </div>
-
-                  <div className="landing-residence-content">
-                    <span>01</span>
-
-                    <h3>1 BEDROOM</h3>
-
-                    <p>
-                      An intelligently designed residence for
-                      contemporary city living.
-                    </p>
-
-                    <a href="#lead-form">
-                      REQUEST PRICING <span>→</span>
-                    </a>
-                  </div>
-                </article>
-
-                <article className="landing-residence-card">
-                  <div className="landing-residence-image">
-                    <img
-                      src="/assets/landing/unit-2.webp"
-                      alt="Riverside Azure two bedroom residence"
-                    />
-                  </div>
-
-                  <div className="landing-residence-content">
-                    <span>02</span>
-
-                    <h3>2 BEDROOM</h3>
-
-                    <p>
-                      Generous proportions created for comfortable
-                      everyday living and entertaining.
-                    </p>
-
-                    <a href="#lead-form">
-                      REQUEST PRICING <span>→</span>
-                    </a>
-                  </div>
-                </article>
-
-                <article className="landing-residence-card">
-                  <div className="landing-residence-image">
-                    <img
-                      src="/assets/landing/unit-3.webp"
-                      alt="Riverside Azure three bedroom residence"
-                    />
-                  </div>
-
-                  <div className="landing-residence-content">
-                    <span>03</span>
-
-                    <h3>3 BEDROOM</h3>
-
-                    <p>
-                      A larger private residence designed for
-                      elevated family living.
-                    </p>
-
-                    <a href="#lead-form">
-                      REQUEST PRICING <span>→</span>
-                    </a>
-                  </div>
-                </article>
-              </div>
-            </div>
-          </section>
-
-          <section id="location" className="landing-location" aria-labelledby="landing-location-title">
-            <div className="landing-container">
-              <div className="landing-location-heading">
-                <div>
-                  <p className="landing-eyebrow landing-eyebrow-dark">
-                    FIND US IN RIVERSIDE
-                  </p>
-
-                  <h2 id="landing-location-title">
-                    A distinguished
-                    <br />
-                    <em>Nairobi address.</em>
-                  </h2>
-                </div>
-
-                <p>
-                  25 Riverside Drive
-                  <br />
-                  Riverside, Nairobi, Kenya
-                </p>
-              </div>
-
-              <div className="landing-map">
-                <iframe
-                  title="Riverside Azure location"
-                  src="https://www.google.com/maps?q=25%20Riverside%20Drive%2C%20Nairobi%2C%20Kenya&output=embed"
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                />
-              </div>
-            </div>
-          </section>
+          <nav aria-label="Page navigation">
+            <a href="#residences">Residences</a>
+            <a href="#location">Location</a>
+          </nav>
+        </header>
+        <div className="rs-shell rs-hero-copy">
+          <p className="rs-label">Riverside Drive · Nairobi</p>
+          <h1>Come home<br />to Riverside.</h1>
+          <p>Explore 1, 2 and 3-bedroom apartments at Riverside Azure.</p>
+          <a className="rs-button" href="#lead-form">Get pricing &amp; availability <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
-      {/* =========================================================
-          EXISTING SITE FOOTER
-      ========================================================= */}
+      <section className="rs-overview" aria-labelledby="rs-overview-title">
+        <div className="rs-shell rs-overview-grid">
+          <div className="rs-overview-copy">
+            <p className="rs-label">Life at Riverside Azure</p>
+            <h2 id="rs-overview-title">Make room for the way you live.</h2>
+            <p>Start your morning in the gym, unwind by the pool, or spend time together in the children’s play area.</p>
+            <img src="/assets/landing/lifestyle-1.webp" alt="Riverside Azure lifestyle render" loading="lazy" />
+            <ul className="rs-amenities">
+              <li>Swimming pool</li><li>Gym</li><li>Children’s play area</li>
+            </ul>
+          </div>
+          <div id="lead-form" className="rs-form" role="region" aria-label="Enquire about Riverside Azure">
+            <ZohoEnquiryForm />
+          </div>
+        </div>
+      </section>
+
+      <section id="residences" className="rs-section" aria-labelledby="rs-residences-title">
+        <div className="rs-shell">
+          <p className="rs-label">The residences</p>
+          <h2 id="rs-residences-title">Find your fit.</h2>
+          <div className="rs-cards">
+            {residences.map(({ bedrooms, image, description }) => (
+              <article className="rs-card" key={bedrooms}>
+                <img src={`/assets/landing/${image}`} alt={`Riverside Azure ${bedrooms} apartment render`} loading="lazy" />
+                <div className="rs-card-copy">
+                  <h3>{bedrooms}</h3>
+                  <p>{description}</p>
+                  <a href="#lead-form" aria-label={`Request pricing for ${bedrooms}`}>Request pricing <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="location" className="rs-section rs-location" aria-labelledby="rs-location-title">
+        <div className="rs-shell rs-location-grid">
+          <div>
+            <p className="rs-label">Location</p>
+            <h2 id="rs-location-title">Find us on Riverside Drive.</h2>
+            <p>25 Riverside Drive<br />Nairobi, Kenya</p>
+            <a className="rs-button" href="#lead-form">Ask about a site visit</a>
+          </div>
+          <iframe
+            title="Riverside Azure location"
+            src="https://www.google.com/maps?q=25%20Riverside%20Drive%2C%20Nairobi%2C%20Kenya&output=embed"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+        </div>
+      </section>
       <Footer />
     </div>
   );
-};
-
-export default LandingPage;
+}
