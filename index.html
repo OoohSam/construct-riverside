@@ -98,6 +98,48 @@
         s.parentNode.insertBefore(b, s);
       })(window.lintrk);
     </script>
+
+
+
+
+<!-- Riverside Azure | Zoho Form Conversion Tracking -->
+<script>
+  (function () {
+    let submissionTracked = false;
+
+    window.addEventListener("message", function (event) {
+      // Accept messages only from Zoho Forms
+      if (event.origin !== "https://forms.zohopublic.com") return;
+
+      const data = event.data;
+
+      if (!data || data.type !== "zf_gtm") return;
+
+      const payload = data.payload;
+
+      if (!payload || payload.e !== "zf_submitform") return;
+
+      // Verify the form alias
+      if (payload.n !== "riverside_azure_lead") return;
+
+      // Prevent duplicate tracking on this page
+      if (submissionTracked) return;
+      submissionTracked = true;
+
+      window.dataLayer = window.dataLayer || [];
+
+      window.dataLayer.push({
+        event: "lead_form_success",
+        form_name: payload.n,
+        form_provider: "Zoho Forms",
+        lead_source: "Website"
+      });
+
+      console.log("Riverside Azure: Lead event sent to GTM");
+    });
+  })();
+</script>
+<!-- End Zoho Form Conversion Tracking -->
   </head>
   <body>
     <noscript>
@@ -112,3 +154,67 @@
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--  -->
