@@ -102,42 +102,34 @@
 
 
 
-<!-- Riverside Azure | Zoho Form Conversion Tracking -->
+
+<!-- Riverside Azure Lead Conversion Tracking -->
 <script>
-  (function () {
-    let submissionTracked = false;
+(function () {
+  const url = new URL(window.location.href);
 
-    window.addEventListener("message", function (event) {
-      // Accept messages only from Zoho Forms
-      if (event.origin !== "https://forms.zohopublic.com") return;
+  if (url.pathname === "/" &&
+      url.searchParams.get("lead") === "success") {
 
-      const data = event.data;
+    window.dataLayer = window.dataLayer || [];
 
-      if (!data || data.type !== "zf_gtm") return;
-
-      const payload = data.payload;
-
-      if (!payload || payload.e !== "zf_submitform") return;
-
-      // Verify the form alias
-      if (payload.n !== "riverside_azure_lead") return;
-
-      // Prevent duplicate tracking on this page
-      if (submissionTracked) return;
-      submissionTracked = true;
-
-      window.dataLayer = window.dataLayer || [];
-
-      window.dataLayer.push({
-        event: "lead_form_success",
-        form_name: payload.n,
-        form_provider: "Zoho Forms",
-        lead_source: "Website"
-      });
-
-      console.log("Riverside Azure: Lead event sent to GTM");
+    window.dataLayer.push({
+      event: "lead_form_success",
+      form_name: "Riverside Azure Enquiry",
+      lead_source: "Website"
     });
-  })();
+
+    // Remove the success parameter to prevent refresh duplicates
+    url.searchParams.delete("lead");
+    window.history.replaceState(
+      window.history.state,
+      "",
+      url.href
+    );
+
+    console.log("Lead conversion event sent to GTM");
+  }
+})();
 </script>
 <!-- End Zoho Form Conversion Tracking -->
   </head>
