@@ -1,113 +1,67 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
     <!-- Google Tag Manager -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtm.js?id=AW-18324663912"
-    ></script>
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
+      (function(w,d,s,l,i){
+        w[l]=w[l]||[];
+        w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+        var f=d.getElementsByTagName(s)[0],j=d.createElement(s),
+            dl=l!='dataLayer'?'&l='+l:'';
+        j.async=true;
+        j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+        f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-KMJJLNJX');
     </script>
+    <!-- End Google Tag Manager -->
 
-    <!-- Google Tag Manager -->
-
-    <!-- some Tag i am adding for whatsapp -->
-
+    <!-- Configure the Google Ads destination in GTM. Keep the existing WhatsApp API. -->
     <script>
+      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
       function gtag_report_conversion(url) {
-        var callback = function () {
-          if (typeof url != "undefined") {
-            window.location = url;
+        var redirected = false;
+        function callback() {
+          if (!redirected && url) {
+            redirected = true;
+            window.location.assign(url);
           }
-        };
-        gtag("event", "conversion", {
+        }
+        // Keep WhatsApp accessible if a blocker prevents the callback.
+        if (url) window.setTimeout(callback, 1500);
+        window.gtag("event", "conversion", {
           send_to: "AW-18324663912/p3V7CKKZ3scdEOjc8KFE",
-          event_callback: callback,
+          event_callback: callback
         });
         return false;
       }
     </script>
-
-    <!-- some Tag i am adding for whatsapp -->
-    <meta
-      name="facebook-domain-verification"
-      content="g4iz8xa2bkbsbstklapn4wni19ii8k"
-    />
-    <meta
-      name="google-site-verification"
-      content="8d5ijk0RLCRAiZb30GQve_SjqJxegrXWB1Qn0rnymy0"
-    />
-    <meta charset="UTF-8" />
+    <meta name="facebook-domain-verification" content="g4iz8xa2bkbsbstklapn4wni19ii8k" />
+    <meta name="google-site-verification" content="8d5ijk0RLCRAiZb30GQve_SjqJxegrXWB1Qn0rnymy0" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0f1a38" />
-
     <link rel="icon" href="/favicon-32.png" type="image/png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-
-    <title>
-      Riverside Azure Apartments | 1, 2 &amp; 3 Bedroom Homes in Riverside,
-      Nairobi
-    </title>
-    <meta
-      name="description"
-      content="Explore Riverside Azure apartments for sale in Nairobi at 25 Riverside Drive. Discover 1, 2 and 3-bedroom residences, amenities, pricing, and investment opportunities in Riverside."
-    />
+    <title>Riverside Azure Apartments | 1, 2 &amp; 3 Bedroom Homes in Riverside, Nairobi</title>
+    <meta name="description" content="Explore Riverside Azure apartments for sale in Nairobi at 25 Riverside Drive. Discover 1, 2 and 3-bedroom residences, amenities, pricing, and investment opportunities in Riverside." />
     <link rel="canonical" href="https://www.riversideazure.co.ke/" />
-
     <meta property="og:site_name" content="Riverside Azure" />
-    <meta
-      property="og:title"
-      content="Luxury Apartments for Sale in Riverside, Nairobi | Riverside Azure"
-    />
-    <meta
-      property="og:description"
-      content="Explore premium 1, 2 and 3-bedroom apartments at Riverside Azure in Riverside, Nairobi. Discover residences, amenities and investment opportunities."
-    />
+    <meta property="og:title" content="Luxury Apartments for Sale in Riverside, Nairobi | Riverside Azure" />
+    <meta property="og:description" content="Explore premium 1, 2 and 3-bedroom apartments at Riverside Azure in Riverside, Nairobi. Discover residences, amenities and investment opportunities." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://www.riversideazure.co.ke/" />
-    <meta
-      property="og:image"
-      content="https://www.riversideazure.co.ke/og-image.webp"
-    />
-    <meta
-      property="og:image:alt"
-      content="Riverside Azure residences in Nairobi"
-    />
+    <meta property="og:image" content="https://www.riversideazure.co.ke/og-image.webp" />
+    <meta property="og:image:alt" content="Riverside Azure residences in Nairobi" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="Luxury Apartments for Sale in Riverside, Nairobi | Riverside Azure"
-    />
-    <meta
-      name="twitter:description"
-      content="Explore premium 1, 2 and 3-bedroom apartments at Riverside Azure in Riverside, Nairobi."
-    />
-    <meta
-      name="twitter:image"
-      content="https://www.riversideazure.co.ke/og-image.webp"
-    />
+    <meta name="twitter:title" content="Luxury Apartments for Sale in Riverside, Nairobi | Riverside Azure" />
+    <meta name="twitter:description" content="Explore premium 1, 2 and 3-bedroom apartments at Riverside Azure in Riverside, Nairobi." />
+    <meta name="twitter:image" content="https://www.riversideazure.co.ke/og-image.webp" />
     <meta name="robots" content="index,follow" />
-
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&family=Playfair+Display:wght@400;600&display=swap"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/pannellum/build/pannellum.css"
-    />
-
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&family=Playfair+Display:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum/build/pannellum.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -124,57 +78,36 @@
         "telephone": "+254 796 529997"
       }
     </script>
-
     <script src="https://cdn.jsdelivr.net/npm/pannellum/build/pannellum.js"></script>
-
-    <script type="text/javascript">
+    <script>
       _linkedin_partner_id = "10331644";
-      window._linkedin_data_partner_ids =
-        window._linkedin_data_partner_ids || [];
+      window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
       window._linkedin_data_partner_ids.push(_linkedin_partner_id);
     </script>
-
-    <script type="text/javascript">
+    <script>
       (function (l) {
         if (!l) {
-          window.lintrk = function (a, b) {
-            window.lintrk.q.push([a, b]);
-          };
+          window.lintrk = function (a, b) { window.lintrk.q.push([a, b]); };
           window.lintrk.q = [];
         }
-
         var s = document.getElementsByTagName("script")[0];
         var b = document.createElement("script");
-
         b.type = "text/javascript";
         b.async = true;
         b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
-
         s.parentNode.insertBefore(b, s);
       })(window.lintrk);
     </script>
   </head>
-
   <body>
     <noscript>
-      <img
-        height="1"
-        width="1"
-        style="display: none"
-        alt=""
-        src="https://px.ads.linkedin.com/collect/?pid=10331644&fmt=gif"
-      />
+      <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KMJJLNJX"
+        height="0" width="0" style="display: none; visibility: hidden"></iframe>
     </noscript>
-
     <noscript>
-      <iframe
-        src="https://www.googletagmanager.com/ns.html?id=GTM-KMJJLNJX"
-        height="0"
-        width="0"
-        style="display: none; visibility: hidden"
-      ></iframe>
+      <img height="1" width="1" style="display: none" alt=""
+        src="https://px.ads.linkedin.com/collect/?pid=10331644&fmt=gif" />
     </noscript>
-
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
