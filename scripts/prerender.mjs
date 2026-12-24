@@ -243,6 +243,18 @@ const routes = [
     image: `${SITE_URL}/og-image.webp`,
     robots: 'index,follow',
   },
+  {
+    path: '/blog/how-to-evaluate-off-plan-apartment-floor-plan-before-buy',
+    title: 'How to Evaluate an Off-Plan Apartment Floor Plan | Riverside Azure',
+    description:
+      'Learn how to evaluate an off-plan apartment floor plan, including room proportions, privacy zoning, wet walls, kitchen workflow, natural light and balcony depth.',
+    canonical: `${SITE_URL}/blog/how-to-evaluate-off-plan-apartment-floor-plan-before-buy`,
+    ogTitle: 'How to Evaluate an Off-Plan Apartment Floor Plan | Riverside Azure',
+    ogDescription:
+      'Learn how to assess room proportions, privacy zoning, natural light, wet-wall placement and balcony depth before buying an off-plan apartment.',
+    image: `${SITE_URL}/og-image.webp`,
+    robots: 'index,follow',
+  },
 ];
 
 function escapeHtml(value) {

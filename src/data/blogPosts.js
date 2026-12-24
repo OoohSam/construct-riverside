@@ -6,6 +6,7 @@ import heroImageOffPlan from "../assets/hero/off_plan_appartments_nairobi.jpeg";
 import heroImage5 from "../assets/hero/GATE.png";
 import heroImage6 from "../assets/hero/Riverside Azure Development.jpg.jpeg";
 import heroImage7 from "../assets/hero/riverside-azure-real-estate-agents-nairobi-kenya.webp";
+import heroImage8 from "../assets/hero/design.jpeg";
 const blogPosts = [
   {
     id: 4,
@@ -1041,349 +1042,349 @@ const blogPosts = [
   //   ],
   // },
   {
-  id: 3,
-  slug: "nairobi-real-estate-market-2026-buyers-investors-guide",
+    id: 3,
+    slug: "nairobi-real-estate-market-2026-buyers-investors-guide",
 
-  title:
-    "What Buyers and Investors Need to Know About Nairobi’s 2026 Real Estate Market",
+    title:
+      "What Buyers and Investors Need to Know About Nairobi’s 2026 Real Estate Market",
 
-  excerpt:
-    "A practical guide to Nairobi’s 2026 real estate market, covering property prices, apartment rental yields, location, affordability and the factors buyers and investors should consider.",
+    excerpt:
+      "A practical guide to Nairobi’s 2026 real estate market, covering property prices, apartment rental yields, location, affordability and the factors buyers and investors should consider.",
 
-  category: "Market Insights",
+    category: "Market Insights",
 
-  date: "September 21, 2026",
+    date: "September 21, 2026",
 
-  readTime: "6 min read",
+    readTime: "6 min read",
 
-  image: heroImage3,
+    image: heroImage3,
 
-  featured: false,
+    featured: false,
 
-  seoTitle:
-    "Nairobi Real Estate Market 2026: What Buyers & Investors Need to Know | Riverside Azure",
+    seoTitle:
+      "Nairobi Real Estate Market 2026: What Buyers & Investors Need to Know | Riverside Azure",
 
-  seoDescription:
-    "Explore Nairobi’s 2026 real estate market, including residential property prices, apartment rental yields, location, affordability and key factors for buyers and investors.",
+    seoDescription:
+      "Explore Nairobi’s 2026 real estate market, including residential property prices, apartment rental yields, location, affordability and key factors for buyers and investors.",
 
-  sections: [
-    {
-      heading: null,
+    sections: [
+      {
+        heading: null,
 
-      blocks: [
-        {
-          type: "paragraph",
-          text:
-            "Nairobi remains Kenya's most important residential property market, but the conversation around real estate in 2026 is changing.",
-        },
+        blocks: [
+          {
+            type: "paragraph",
+            text:
+              "Nairobi remains Kenya's most important residential property market, but the conversation around real estate in 2026 is changing.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "For buyers, the question is about where to buy, what type of property to buy, how much to pay, what rental income is realistic, and how location and property quality affect long-term value.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "For buyers, the question is about where to buy, what type of property to buy, how much to pay, what rental income is realistic, and how location and property quality affect long-term value.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "For investors, the Nairobi real estate market is becoming more segmented. Apartments, detached homes, established suburbs and satellite towns are not necessarily moving in the same direction. Recent market data shows modest residential price growth nationally, while apartment performance varies considerably by market segment and location.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "For investors, the Nairobi real estate market is becoming more segmented. Apartments, detached homes, established suburbs and satellite towns are not necessarily moving in the same direction. Recent market data shows modest residential price growth nationally, while apartment performance varies considerably by market segment and location.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "According to the Kenya National Bureau of Statistics (KNBS), residential property prices increased by 4.8% year-on-year in Q1 2026, with a 0.6% increase between Q4 2025 and Q1 2026.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "According to the Kenya National Bureau of Statistics (KNBS), residential property prices increased by 4.8% year-on-year in Q1 2026, with a 0.6% increase between Q4 2025 and Q1 2026.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "This means buyers and investors need to look beyond headlines and understand the underlying market.",
-        },
-      ],
-    },
+          {
+            type: "paragraph",
+            text:
+              "This means buyers and investors need to look beyond headlines and understand the underlying market.",
+          },
+        ],
+      },
 
-    {
-      heading: "Nairobi Real Estate Market at a Glance",
+      {
+        heading: "Nairobi Real Estate Market at a Glance",
 
-      blocks: [
-        {
-          type: "paragraph",
-          text:
-            "The 2026 Nairobi property market can broadly be described as a selective and increasingly data-driven market.",
-        },
+        blocks: [
+          {
+            type: "paragraph",
+            text:
+              "The 2026 Nairobi property market can broadly be described as a selective and increasingly data-driven market.",
+          },
 
-        {
-          type: "paragraph",
-          text: "Some of the key factors shaping the market include:",
-        },
+          {
+            type: "paragraph",
+            text: "Some of the key factors shaping the market include:",
+          },
 
-        {
-          type: "list",
-          items: [
-            "Residential property prices continue to record growth, although the pace varies by property type and location.",
-            "Apartments remain an important part of Nairobi's investment market.",
-            "Rental income remains a major consideration for investors.",
-            "Established, well-connected neighborhoods continue to attract demand.",
-            "Buyers are increasingly evaluating properties based on location, amenities, quality, security and potential rental demand.",
-            "Financing costs remain an important consideration when assessing affordability.",
-            "Property performance varies significantly from one neighborhood to another.",
-          ],
-        },
+          {
+            type: "list",
+            items: [
+              "Residential property prices continue to record growth, although the pace varies by property type and location.",
+              "Apartments remain an important part of Nairobi's investment market.",
+              "Rental income remains a major consideration for investors.",
+              "Established, well-connected neighborhoods continue to attract demand.",
+              "Buyers are increasingly evaluating properties based on location, amenities, quality, security and potential rental demand.",
+              "Financing costs remain an important consideration when assessing affordability.",
+              "Property performance varies significantly from one neighborhood to another.",
+            ],
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "Cytonn's H1 2026 Nairobi Metropolitan Area residential analysis recorded an average 6.1% rental yield for apartments, with average apartment price appreciation of 1.7% during the period. The upper-mid-end apartment segment recorded a 7.0% average rental yield and 1.6% price appreciation.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "Cytonn's H1 2026 Nairobi Metropolitan Area residential analysis recorded an average 6.1% rental yield for apartments, with average apartment price appreciation of 1.7% during the period. The upper-mid-end apartment segment recorded a 7.0% average rental yield and 1.6% price appreciation.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "These figures are market averages, not guaranteed returns for individual properties. Actual performance depends on factors such as purchase price, location, property type, occupancy, operating costs and rental demand.",
-        },
-      ],
-    },
+          {
+            type: "paragraph",
+            text:
+              "These figures are market averages, not guaranteed returns for individual properties. Actual performance depends on factors such as purchase price, location, property type, occupancy, operating costs and rental demand.",
+          },
+        ],
+      },
 
-    {
-      heading: "What Is Happening to Property Prices in Nairobi in 2026?",
+      {
+        heading: "What Is Happening to Property Prices in Nairobi in 2026?",
 
-      blocks: [
-        {
-          type: "paragraph",
-          text:
-            "The Kenyan residential property market entered 2026 with moderate price growth.",
-        },
+        blocks: [
+          {
+            type: "paragraph",
+            text:
+              "The Kenyan residential property market entered 2026 with moderate price growth.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "KNBS recorded a 4.8% annual increase in residential property prices in Q1 2026.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "KNBS recorded a 4.8% annual increase in residential property prices in Q1 2026.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "However, a national figure does not tell the whole Nairobi story.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "However, a national figure does not tell the whole Nairobi story.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "The market is highly segmented. Apartment prices, detached houses and properties in different neighborhoods can perform differently.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "The market is highly segmented. Apartment prices, detached houses and properties in different neighborhoods can perform differently.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "KNBS's Economic Survey 2026 noted a divergence between apartments and standalone houses. Apartment indices generally declined or remained volatile across Nairobi strata through 2025, while standalone house price indices showed a stronger upward trend, particularly in Nairobi's middle and upper segments.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "KNBS's Economic Survey 2026 noted a divergence between apartments and standalone houses. Apartment indices generally declined or remained volatile across Nairobi strata through 2025, while standalone house price indices showed a stronger upward trend, particularly in Nairobi's middle and upper segments.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "For buyers, this highlights an important point: There is no single \"Nairobi property market.\" There are multiple submarkets operating within the city.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "For buyers, this highlights an important point: There is no single \"Nairobi property market.\" There are multiple submarkets operating within the city.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "A property in Riverside does not necessarily have the same investment characteristics as an apartment in Kilimani, a house in Karen or a development in a satellite town.",
-        },
-      ],
-    },
+          {
+            type: "paragraph",
+            text:
+              "A property in Riverside does not necessarily have the same investment characteristics as an apartment in Kilimani, a house in Karen or a development in a satellite town.",
+          },
+        ],
+      },
 
-    {
-      heading: "Are Apartments a Good Investment in Nairobi in 2026?",
+      {
+        heading: "Are Apartments a Good Investment in Nairobi in 2026?",
 
-      blocks: [
-        {
-          type: "paragraph",
-          text:
-            "Apartments continue to play a significant role in Nairobi's residential investment market.",
-        },
+        blocks: [
+          {
+            type: "paragraph",
+            text:
+              "Apartments continue to play a significant role in Nairobi's residential investment market.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "According to Cytonn's H1 2026 analysis, apartments across the Nairobi Metropolitan Area recorded an average rental yield of 6.1% and average total returns of 7.8%, combining rental yield and price appreciation.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "According to Cytonn's H1 2026 analysis, apartments across the Nairobi Metropolitan Area recorded an average rental yield of 6.1% and average total returns of 7.8%, combining rental yield and price appreciation.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "The upper-mid-end apartment segment performed particularly strongly, recording an average rental yield of 7.0% and average total returns of 8.6% during the period. Westlands, Upper Hill and Kilimani were among the stronger-performing nodes within this segment.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "The upper-mid-end apartment segment performed particularly strongly, recording an average rental yield of 7.0% and average total returns of 8.6% during the period. Westlands, Upper Hill and Kilimani were among the stronger-performing nodes within this segment.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "But investors should be careful when interpreting rental yield figures.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "But investors should be careful when interpreting rental yield figures.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "A city-wide or segment-wide average does not mean every apartment will generate the same return.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "A city-wide or segment-wide average does not mean every apartment will generate the same return.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "The actual performance of an apartment depends on:",
-        },
+          {
+            type: "paragraph",
+            text:
+              "The actual performance of an apartment depends on:",
+          },
 
-        {
-          type: "numbered-list",
-          items: [
-            "Purchase price",
-            "Monthly rent",
-            "Occupancy",
-            "Service charges",
-            "Property management costs",
-            "Maintenance expenses",
-            "Taxes",
-            "Vacancy periods",
-            "Financing costs",
-            "Resale demand",
-          ],
-        },
+          {
+            type: "numbered-list",
+            items: [
+              "Purchase price",
+              "Monthly rent",
+              "Occupancy",
+              "Service charges",
+              "Property management costs",
+              "Maintenance expenses",
+              "Taxes",
+              "Vacancy periods",
+              "Financing costs",
+              "Resale demand",
+            ],
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "This is why buying the right property at the right price matters as much as choosing the right neighbourhood.",
-        },
-      ],
-    },
+          {
+            type: "paragraph",
+            text:
+              "This is why buying the right property at the right price matters as much as choosing the right neighbourhood.",
+          },
+        ],
+      },
 
-    {
-      heading: "Which Nairobi Locations Should Property Buyers Consider?",
+      {
+        heading: "Which Nairobi Locations Should Property Buyers Consider?",
 
-      blocks: [
-        {
-          type: "paragraph",
-          text:
-            "Location remains one of the most important variables in real estate.",
-        },
+        blocks: [
+          {
+            type: "paragraph",
+            text:
+              "Location remains one of the most important variables in real estate.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "\"Best area\" depends on what the buyer is trying to achieve.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "\"Best area\" depends on what the buyer is trying to achieve.",
+          },
 
-        {
-          type: "subheading",
-          text: "For Homeowners",
-        },
+          {
+            type: "subheading",
+            text: "For Homeowners",
+          },
 
-        {
-          type: "list",
-          items: [
-            "Accessibility",
-            "Security",
-            "Schools",
-            "Healthcare",
-            "Lifestyle amenities",
-            "Green space",
-            "Community",
-            "Commute times",
-          ],
-        },
+          {
+            type: "list",
+            items: [
+              "Accessibility",
+              "Security",
+              "Schools",
+              "Healthcare",
+              "Lifestyle amenities",
+              "Green space",
+              "Community",
+              "Commute times",
+            ],
+          },
 
-        {
-          type: "subheading",
-          text: "For Investors",
-        },
+          {
+            type: "subheading",
+            text: "For Investors",
+          },
 
-        {
-          type: "list",
-          items: [
-            "Rental demand",
-            "Tenant profile",
-            "Occupancy",
-            "Purchase price",
-            "Rental yield",
-            "Capital appreciation potential",
-            "Resale liquidity",
-            "Infrastructure",
-          ],
-        },
+          {
+            type: "list",
+            items: [
+              "Rental demand",
+              "Tenant profile",
+              "Occupancy",
+              "Purchase price",
+              "Rental yield",
+              "Capital appreciation potential",
+              "Resale liquidity",
+              "Infrastructure",
+            ],
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "For example, Cytonn's H1 2026 data shows meaningful differences between apartment submarkets. Westlands recorded an average rental yield of 7.4% in the upper-mid-end segment, while the broader apartment market averaged 6.1%.",
-        },
+          {
+            type: "paragraph",
+            text:
+              "For example, Cytonn's H1 2026 data shows meaningful differences between apartment submarkets. Westlands recorded an average rental yield of 7.4% in the upper-mid-end segment, while the broader apartment market averaged 6.1%.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "This illustrates why investors should assess individual locations and properties rather than relying on Nairobi-wide averages.",
-        },
-      ],
-    },
+          {
+            type: "paragraph",
+            text:
+              "This illustrates why investors should assess individual locations and properties rather than relying on Nairobi-wide averages.",
+          },
+        ],
+      },
 
-    {
-      heading: "What Should Buyers and Investors Focus On?",
+      {
+        heading: "What Should Buyers and Investors Focus On?",
 
-      blocks: [
-        {
-          type: "paragraph",
-          text:
-            "As Nairobi continues to evolve, the opportunities in real estate will increasingly belong to buyers and investors who understand not just where property is being built, but why people want to live, work and invest there.",
-        },
+        blocks: [
+          {
+            type: "paragraph",
+            text:
+              "As Nairobi continues to evolve, the opportunities in real estate will increasingly belong to buyers and investors who understand not just where property is being built, but why people want to live, work and invest there.",
+          },
 
-        {
-          type: "paragraph",
-          text:
-            "When assessing a property, consider the location, purchase price, property type, rental demand, quality, amenities, accessibility, financing costs and potential resale demand together rather than relying on a single market statistic.",
-        },
-      ],
-    },
-  ],
+          {
+            type: "paragraph",
+            text:
+              "When assessing a property, consider the location, purchase price, property type, rental demand, quality, amenities, accessibility, financing costs and potential resale demand together rather than relying on a single market statistic.",
+          },
+        ],
+      },
+    ],
 
-  faqs: [
-    {
-      question: "How is the Nairobi real estate market performing in 2026?",
-      answer:
-        "The Kenyan residential property market recorded a 4.8% year-on-year increase in residential property prices in Q1 2026, according to KNBS. However, performance varies significantly by property type and location.",
-    },
+    faqs: [
+      {
+        question: "How is the Nairobi real estate market performing in 2026?",
+        answer:
+          "The Kenyan residential property market recorded a 4.8% year-on-year increase in residential property prices in Q1 2026, according to KNBS. However, performance varies significantly by property type and location.",
+      },
 
-    {
-      question: "What is the average apartment rental yield in Nairobi in 2026?",
-      answer:
-        "Cytonn's H1 2026 analysis recorded an average rental yield of 6.1% for apartments across the Nairobi Metropolitan Area. This is a market average and does not guarantee the performance of an individual property.",
-    },
+      {
+        question: "What is the average apartment rental yield in Nairobi in 2026?",
+        answer:
+          "Cytonn's H1 2026 analysis recorded an average rental yield of 6.1% for apartments across the Nairobi Metropolitan Area. This is a market average and does not guarantee the performance of an individual property.",
+      },
 
-    {
-      question: "Are apartments a good investment in Nairobi?",
-      answer:
-        "Apartments remain an important part of Nairobi's residential investment market, but individual performance depends on factors including purchase price, rent, occupancy, operating costs, location and resale demand.",
-    },
+      {
+        question: "Are apartments a good investment in Nairobi?",
+        answer:
+          "Apartments remain an important part of Nairobi's residential investment market, but individual performance depends on factors including purchase price, rent, occupancy, operating costs, location and resale demand.",
+      },
 
-    {
-      question: "Which factors should I consider before buying property in Nairobi?",
-      answer:
-        "Buyers should consider location, purchase price, property type, quality, amenities, accessibility, security, rental demand, financing costs, service charges and potential resale demand.",
-    },
+      {
+        question: "Which factors should I consider before buying property in Nairobi?",
+        answer:
+          "Buyers should consider location, purchase price, property type, quality, amenities, accessibility, security, rental demand, financing costs, service charges and potential resale demand.",
+      },
 
-    {
-      question: "Does location affect property investment performance in Nairobi?",
-      answer:
-        "Yes. Property performance can vary significantly between Nairobi neighborhoods and market segments. Rental demand, tenant profiles, purchase prices, infrastructure and resale liquidity can differ from one location to another.",
-    },
-  ],
+      {
+        question: "Does location affect property investment performance in Nairobi?",
+        answer:
+          "Yes. Property performance can vary significantly between Nairobi neighborhoods and market segments. Rental demand, tenant profiles, purchase prices, infrastructure and resale liquidity can differ from one location to another.",
+      },
+    ],
 
-  conclusion: [
-    "Nairobi's 2026 real estate market is increasingly segmented, making it important for buyers and investors to look beyond broad market averages.",
+    conclusion: [
+      "Nairobi's 2026 real estate market is increasingly segmented, making it important for buyers and investors to look beyond broad market averages.",
 
-    "Property prices, rental yields and investment performance can vary significantly depending on location, property type, purchase price, demand and operating costs.",
+      "Property prices, rental yields and investment performance can vary significantly depending on location, property type, purchase price, demand and operating costs.",
 
-    "For buyers exploring apartments in established Nairobi neighborhoods such as Riverside, understanding the wider market can help provide useful context when evaluating a specific property.",
-  ],
-},
+      "For buyers exploring apartments in established Nairobi neighborhoods such as Riverside, understanding the wider market can help provide useful context when evaluating a specific property.",
+    ],
+  },
   {
     id: 3,
     slug: "how-to-choose-the-right-apartment-in-nairobi",
@@ -1716,13 +1717,7 @@ const blogPosts = [
       },
     ],
 
-    conclusion: [
-      "Choosing the right apartment in Nairobi starts with understanding how you live today and how your needs may change in the future.",
-
-      "Location, apartment size, building quality, amenities, management and investment potential should all be considered before making a decision.",
-
-      "For buyers exploring premium apartments in Riverside, Riverside Azure offers 1-, 2- and 3-bedroom residences designed around modern urban living on Riverside Drive.",
-    ],
+    conclusion: [],
   },
   {
     id: 5,
@@ -1926,11 +1921,7 @@ const blogPosts = [
       },
     ],
 
-    conclusion: [
-      "An off-plan apartment payment plan can make it easier to enter the Riverside property market by spreading payments across a defined construction period.",
-      "The payment structure should always be assessed alongside the developer’s track record, title and approvals, sale agreement, service charges and realistic investment assumptions.",
-      "For buyers considering Riverside Azure, the next step is to confirm current availability, unit pricing and a tailored payment schedule before arranging a site visit or virtual consultation.",
-    ],
+    conclusion: [],
   },
   {
     id: 6,
@@ -2066,11 +2057,11 @@ const blogPosts = [
             text:
               "During Nairobi's construction boom, some developers squeezed many small, poorly lit units onto a single floor plate. Cramped layouts are often the first to struggle when tenants have options and when a suburb begins to show signs of oversupply.",
           },
-          {
+         {
             type: "subheading",
             text: "Natural Light and Cross-Ventilation",
           },
- {
+          {
             type: "paragraph",
             text:
               "Floor-to-ceiling glazing and thoughtful building orientation can take advantage of Riverside's mature tree canopy rather than placing one residence in a view of a neighbour's balcony only metres away.",
@@ -2160,6 +2151,105 @@ const blogPosts = [
       "The key buyer checks remain practical: confirm water and power infrastructure, parking and access, usable layouts, amenities and the developer's delivery record.",
       "For buyers considering Riverside Azure, compare current unit details, specifications and payment terms against the same evidence and make the decision with independent professional advice where appropriate.",
     ],
+  },
+  {
+    id: 7,
+    slug: "how-to-evaluate-off-plan-apartment-floor-plan-before-buy",
+    title: "How to Evaluate an Off-Plan Apartment Floor Plan Before You Buy",
+    excerpt: "Look beyond headline square metres. Learn how to assess room proportions, privacy zoning, natural light, wet-wall placement, and balcony depth on an off-plan apartment floor plan.",
+    category: "Buying Guide",
+    date: "December 23, 2026",
+    readTime: "6 min read",
+    image: heroImage8,
+    featured: false,
+    seoTitle: "How to Evaluate an Off-Plan Apartment Floor Plan | Riverside Azure",
+    seoDescription: "Learn how to evaluate an off-plan apartment floor plan, including room proportions, privacy zoning, wet walls, kitchen workflow, natural light and balcony depth.",
+    sections: [
+      {
+        heading: null,
+        blocks: [
+          {
+            type: "html",
+            html: 'When reviewing <a href="https://www.riversideazure.co.ke/riverside" style="text-decoration: underline;"><u>off-plan apartments in Nairobi</u></a>, most buyers compare two headline numbers on a brochure: the number of bedrooms and the total square metres. Yet two apartments with the exact same floor area can feel completely different once you move in.',
+          },
+          { type: "paragraph", text: "One layout may waste 15% of its footprint on long, dark hallways while squeezing the living room into a narrow strip. Another with the same square footage may feel open, bright, and effortless to furnish because every wall, window, and doorway was placed with daily routines in mind." },
+          { type: "paragraph", text: "Because an off-plan purchase relies on architectural drawings rather than a finished walk-through, knowing how to read a floor plan critically is one of the most practical skills a buyer can have. Here is what to examine on a 2D floor plan before choosing a unit." },
+        ],
+      },
+      {
+        heading: "1. Separate Public Entertaining Zones from Private Bedrooms",
+        blocks: [
+          { type: "paragraph", text: "A well-resolved apartment layout divides the home into two clear zones: a social zone near the entrance and a quiet sleeping zone tucked further inside." },
+          { type: "subheading", text: "Entry Sightlines" },
+          { type: "paragraph", text: "Look at what you see the moment the front door opens. Ideally, the entrance leads into a defined foyer or directly into the living and dining area, rather than offering an unobstructed view straight down a bedroom corridor or into an open bathroom door." },
+          { type: "subheading", text: "Guest Washroom Placement" },
+          { type: "paragraph", text: "In 2- and 3-bedroom residences, check whether visitors have access to a guest cloakroom or common bathroom without walking past private bedrooms. Keeping guest traffic contained near the main living space protects household privacy when hosting." },
+        ],
+      },
+      {
+        heading: "2. Check Wet-Wall Alignment and Acoustic Privacy",
+        blocks: [
+          { type: "paragraph", text: "Acoustic comfort in an apartment comes down to where plumbing pipes, kitchens, and bedrooms sit relative to one another." },
+          { type: "subheading", text: "Back-to-Back Plumbing Walls" },
+          { type: "paragraph", text: "Trace where the kitchen sink, laundry area, and bathrooms are positioned on the plan. Layouts that group bathrooms and kitchens along shared wet walls keep plumbing runs compact, reduce pipe noise traveling through living spaces, and simplify future maintenance." },
+          { type: "subheading", text: "Bedroom Buffer Walls" },
+          { type: "paragraph", text: "Look at what sits on the other side of the primary bedroom headboard wall. Bedrooms buffered by built-in wardrobes, en-suite bathrooms, or hallways remain noticeably quieter than bedrooms sharing a thin partition wall directly with a main lounge or neighboring lift lobby." },
+        ],
+      },
+      {
+        heading: "3. Look Beyond Total Square Metres to Usable Room Proportions",
+        blocks: [
+          { type: "paragraph", text: "Headline square footage can be misleading if circulation corridors consume too much of the floor plate. When reviewing room dimensions, test how real furniture fits into each space." },
+          { type: "subheading", text: "Living and Dining Clearance" },
+          { type: "paragraph", text: "Check whether the lounge and dining area can comfortably hold a full sofa set, coffee table, media console, and dining table while still leaving clear walking paths to the balcony and kitchen. Square or well-proportioned rectangular rooms furnish far more efficiently than long, narrow bowling-alley layouts." },
+          { type: "subheading", text: "Bedroom Scale and Wardrobe Depth" },
+          { type: "paragraph", text: "Verify that secondary bedrooms accommodate a proper bed and bedside tables without blocking wardrobe doors or window openings. Built-in wardrobes recessed into wall niches preserve clean floor space compared to bulky standalone units." },
+        ],
+      },
+      {
+        heading: "4. Assess Kitchen Workflow, Ventilation, and Utility Space",
+        blocks: [
+          { type: "paragraph", text: "In Nairobi homes, kitchens and laundry areas work hard every day, yet they are often under-examined on glossy marketing plans." },
+          { type: "subheading", text: "Open-Plan vs. Semi-Closed Kitchens" },
+          { type: "paragraph", text: "Trace the working triangle between the sink, hob, and refrigerator. Whether you prefer an open-plan kitchen with an island or a semi-closed layout, confirm there is sufficient counter preparation length and overhead storage rather than a single short wall of cabinetry." },
+          { type: "subheading", text: "Dedicated Utility and Laundry Yard" },
+          { type: "paragraph", text: "Look for a dedicated laundry area or utility yard tucked off the kitchen with plumbing points for a washing machine, space for drying, and natural airflow. Keeping laundry equipment out of the main kitchen or main balcony keeps living areas uncluttered." },
+        ],
+      },
+      {
+        heading: "5. Evaluate Balcony Depth and Window Orientation",
+        blocks: [
+          {
+            type: "html",
+            html: 'Floor-to-ceiling windows and private balconies are defining features of modern <a href="https://www.riversideazure.co.ke/riverside" style="text-decoration: underline;"><u>apartments on Riverside Drive</u></a>, but their practical value depends on proportions and orientation.',
+          },
+          { type: "subheading", text: "Functional Balcony Depth" },
+          { type: "paragraph", text: "A narrow 0.9-metre balcony functions mainly as an architectural ledge, whereas a deeper balcony allows space for outdoor seating, morning coffee, or potted plants without blocking sliding glass doors." },
+          { type: "subheading", text: "Natural Light and Cross-Ventilation" },
+          { type: "paragraph", text: "Check which rooms have direct exterior windows. Dual-aspect layouts or units with wide glazing across both the living area and bedrooms bring in steady daylight throughout the day and allow fresh air to circulate naturally across the apartment." },
+        ],
+      },
+      {
+        heading: "Applying the Floor Plan Checklist to Riverside Azure",
+        blocks: [
+          {
+            type: "html",
+            html: 'At <a href="https://www.riversideazure.co.ke/" style="text-decoration: underline;"><u>Riverside Azure</u></a> on 25 Riverside Drive, the <a href="https://www.riversideazure.co.ke/units" style="text-decoration: underline;"><u>1-, 2- and 3-bedroom residences</u></a> are planned around functional zoning, full-height glazing, practical kitchen and utility layouts, and generous living proportions tailored to everyday comfort.',
+          },
+          {
+            type: "html",
+            html: 'When comparing <a href="https://www.riversideazure.co.ke/riverside" style="text-decoration: underline;"><u>apartments for sale in Riverside</u></a>, request the dimensioned unit floor plans alongside the typical floor plate so you can review room measurements, window placement, and orientation side by side before reserving.',
+          },
+          { type: "paragraph", text: "Evaluating an off-plan apartment through its floor plan shifts your decision from surface aesthetics to how the home actually performs day to day. Looking closely at privacy zoning, room dimensions, kitchen and utility layouts, wet-wall alignment, and natural light helps ensure the residence you choose remains comfortable and practical long after handover." },
+          {
+            type: "html",
+            html: 'For buyers exploring <a href="https://www.riversideazure.co.ke/riverside" style="text-decoration: underline;"><u>luxury residences on Riverside Drive</u></a>, you can compare current layouts and request full dimensioned unit plans by <a href="https://www.riversideazure.co.ke/contact" style="text-decoration: underline;"><u>getting in touch with the Riverside Azure team</u></a>.',
+          },
+        ],
+      },
+    ],
+    faqs: [],
+    conclusion: [],
   },
 ];
 

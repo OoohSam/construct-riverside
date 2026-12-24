@@ -1,4 +1,3 @@
-
 import React from "react";
 import { Link, useParams } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -80,6 +79,15 @@ const BlogPost = () => {
           <div key={index} style={styles.formula}>
             {block.text}
           </div>
+        );
+
+      case "html":
+        return (
+          <p
+            key={index}
+            style={styles.paragraph}
+            dangerouslySetInnerHTML={{ __html: block.html }}
+          />
         );
 
       default:
